@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1250" viewBox="0 0 1800 1250">
+<rect x="0" y="0" width="1800" height="1250" rx="0" fill="#142522" stroke="#142522" stroke-width="0"/>
+<rect x="20" y="20" width="1760" height="1210" rx="12" fill="none" stroke="#bfa16b" stroke-width="2"/>
+<text x="60" y="70" font-family="DejaVu Sans" font-size="35" font-weight="700" fill="#e5dbc3" text-anchor="start">BA KHU VỰC SAU THANH KHÊ</text>
+<text x="60" y="108" font-family="DejaVu Sans" font-size="19" font-weight="400" fill="#adbbb1" text-anchor="start">Tọa độ logical • Bắc ở trên • biểu diễn anchor theo 14 / 18; không phải navmesh hoặc level art.</text>
+<text x="60" y="170" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#f0d7a5" text-anchor="start">TRÚC LÂM</text>
+<text x="570" y="170" font-family="DejaVu Sans" font-size="21" font-weight="400" fill="#a7bcb0" text-anchor="end">50×40</text>
+<rect x="75" y="230" width="490.00000000000006" height="392.0" rx="0" fill="#2e483c" stroke="#bfa16b" stroke-width="1"/>
+<line x1="75.0" y1="230" x2="75.0" y2="622.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="78.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">0</text>
+<line x1="173.0" y1="230" x2="173.0" y2="622.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="176.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">10</text>
+<line x1="271.0" y1="230" x2="271.0" y2="622.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="274.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">20</text>
+<line x1="369.0" y1="230" x2="369.0" y2="622.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="372.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">30</text>
+<line x1="467.0" y1="230" x2="467.0" y2="622.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="470.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">40</text>
+<line x1="75" y1="230.0" x2="565.0" y2="230.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="69" y="243.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">0</text>
+<line x1="75" y1="328.0" x2="565.0" y2="328.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="69" y="341.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">10</text>
+<line x1="75" y1="426.0" x2="565.0" y2="426.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="69" y="439.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">20</text>
+<line x1="75" y1="524.0" x2="565.0" y2="524.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="69" y="537.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">30</text>
+<line x1="79.9" y1="430.9" x2="77.9" y2="407.9" stroke="#e5dbc3" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="79.9" cy="430.9" r="2.5" fill="#e5dbc3" stroke="none" stroke-width="1.5"/>
+<circle cx="77.9" cy="407.9" r="12" fill="#142522" stroke="#e5dbc3" stroke-width="2"/>
+<text x="77.9" y="411.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">1</text>
+<line x1="109.30000000000001" y1="430.9" x2="117.30000000000001" y2="454.9" stroke="#83b7c2" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="109.30000000000001" cy="430.9" r="2.5" fill="#83b7c2" stroke="none" stroke-width="1.5"/>
+<circle cx="117.30000000000001" cy="454.9" r="12" fill="#142522" stroke="#83b7c2" stroke-width="2"/>
+<text x="117.30000000000001" y="458.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">2</text>
+<circle cx="197.5" cy="352.5" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="197.5" y="356.5" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">3</text>
+<circle cx="305.3" cy="430.9" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="305.3" y="434.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">4</text>
+<circle cx="413.1" cy="509.3" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="413.1" y="513.3" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">5</text>
+<circle cx="275.9" cy="313.3" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="275.9" y="317.3" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">6</text>
+<circle cx="393.5" cy="352.5" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="393.5" y="356.5" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">7</text>
+<circle cx="471.90000000000003" cy="313.3" r="12" fill="#142522" stroke="#bfa16b" stroke-width="2"/>
+<text x="471.90000000000003" y="317.3" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">8</text>
+<circle cx="560.1" cy="430.9" r="12" fill="#142522" stroke="#e5dbc3" stroke-width="2"/>
+<text x="560.1" y="434.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">9</text>
+<circle cx="70" cy="745" r="10" fill="#142522" stroke="#e5dbc3" stroke-width="1.5"/>
+<text x="70" y="749" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">1</text>
+<text x="90" y="750" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Portal từ làng</text>
+<text x="570" y="750" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(0,20)</text>
+<circle cx="70" cy="777" r="10" fill="#142522" stroke="#83b7c2" stroke-width="1.5"/>
+<text x="70" y="781" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">2</text>
+<text x="90" y="782" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">cp_forest</text>
+<text x="570" y="782" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(3,20)</text>
+<circle cx="70" cy="809" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="70" y="813" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">3</text>
+<text x="90" y="814" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Wolf pack A ×2</text>
+<text x="570" y="814" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(12,12)</text>
+<circle cx="70" cy="841" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="70" y="845" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">4</text>
+<text x="90" y="846" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Wolf pack B ×2</text>
+<text x="570" y="846" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(23,20)</text>
+<circle cx="70" cy="873" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="70" y="877" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">5</text>
+<text x="90" y="878" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Wolf pack C ×2</text>
+<text x="570" y="878" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(34,28)</text>
+<circle cx="70" cy="905" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="70" y="909" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">6</text>
+<text x="90" y="910" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Độc Đằng</text>
+<text x="570" y="910" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(20,8)</text>
+<circle cx="70" cy="937" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="70" y="941" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">7</text>
+<text x="90" y="942" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Độc Đằng</text>
+<text x="570" y="942" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(32,12)</text>
+<circle cx="70" cy="969" r="10" fill="#142522" stroke="#bfa16b" stroke-width="1.5"/>
+<text x="70" y="973" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">8</text>
+<text x="90" y="974" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Khoảng thoáng tùy chọn</text>
+<text x="570" y="974" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(40,8)</text>
+<circle cx="70" cy="1001" r="10" fill="#142522" stroke="#e5dbc3" stroke-width="1.5"/>
+<text x="70" y="1005" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">9</text>
+<text x="90" y="1006" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Portal Bãi Hoang</text>
+<text x="570" y="1006" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(49,20)</text>
+<line x1="60" y1="1089" x2="572" y2="1089" stroke="#bfa16b" stroke-width="1" stroke-dasharray=""/>
+<text x="60" y="1121" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#afc2b8" text-anchor="start">Gate Bãi Hoang mở khi mq_03 claimed.</text>
+<text x="60" y="1148" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#afc2b8" text-anchor="start">Wolf pack = vị trí nhóm, không phải 1 cá thể.</text>
+<text x="635" y="170" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#f0d7a5" text-anchor="start">BÃI HOANG</text>
+<text x="1145" y="170" font-family="DejaVu Sans" font-size="21" font-weight="400" fill="#a7bcb0" text-anchor="end">50×50</text>
+<rect x="650" y="230" width="490.00000000000006" height="490.00000000000006" rx="0" fill="#514838" stroke="#bfa16b" stroke-width="1"/>
+<line x1="650.0" y1="230" x2="650.0" y2="720.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="653.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">0</text>
+<line x1="748.0" y1="230" x2="748.0" y2="720.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="751.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">10</text>
+<line x1="846.0" y1="230" x2="846.0" y2="720.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="849.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">20</text>
+<line x1="944.0" y1="230" x2="944.0" y2="720.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="947.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">30</text>
+<line x1="1042.0" y1="230" x2="1042.0" y2="720.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="1045.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">40</text>
+<line x1="650" y1="230.0" x2="1140.0" y2="230.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="644" y="243.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">0</text>
+<line x1="650" y1="328.0" x2="1140.0" y2="328.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="644" y="341.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">10</text>
+<line x1="650" y1="426.0" x2="1140.0" y2="426.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="644" y="439.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">20</text>
+<line x1="650" y1="524.0" x2="1140.0" y2="524.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="644" y="537.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">30</text>
+<line x1="650" y1="622.0" x2="1140.0" y2="622.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="644" y="635.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">40</text>
+<circle cx="978.3" cy="479.9" r="9.8" fill="none" stroke="#b0cb8c" stroke-width="2.5"/>
+<circle cx="1076.3" cy="479.9" r="58.800000000000004" fill="none" stroke="#d08c75" stroke-width="2.5"/>
+<line x1="654.9" y1="479.9" x2="651.9" y2="456.9" stroke="#e5dbc3" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="654.9" cy="479.9" r="2.5" fill="#e5dbc3" stroke="none" stroke-width="1.5"/>
+<circle cx="651.9" cy="456.9" r="12" fill="#142522" stroke="#e5dbc3" stroke-width="2"/>
+<text x="651.9" y="460.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">1</text>
+<line x1="684.3" y1="479.9" x2="694.3" y2="502.9" stroke="#83b7c2" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="684.3" cy="479.9" r="2.5" fill="#83b7c2" stroke="none" stroke-width="1.5"/>
+<circle cx="694.3" cy="502.9" r="12" fill="#142522" stroke="#83b7c2" stroke-width="2"/>
+<text x="694.3" y="506.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">2</text>
+<circle cx="772.5" cy="411.3" r="12" fill="#142522" stroke="#bfa16b" stroke-width="2"/>
+<text x="772.5" y="415.3" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">3</text>
+<line x1="880.3" y1="479.9" x2="865.3" y2="463.9" stroke="#bfa16b" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="880.3" cy="479.9" r="2.5" fill="#bfa16b" stroke="none" stroke-width="1.5"/>
+<circle cx="865.3" cy="463.9" r="12" fill="#142522" stroke="#bfa16b" stroke-width="2"/>
+<text x="865.3" y="467.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">4</text>
+<line x1="968.5" y1="548.5" x2="980.5" y2="564.5" stroke="#bfa16b" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="968.5" cy="548.5" r="2.5" fill="#bfa16b" stroke="none" stroke-width="1.5"/>
+<circle cx="980.5" cy="564.5" r="12" fill="#142522" stroke="#bfa16b" stroke-width="2"/>
+<text x="980.5" y="568.5" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">5</text>
+<circle cx="792.1" cy="528.9000000000001" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="792.1" y="532.9000000000001" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">6</text>
+<circle cx="890.1" cy="568.1" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="890.1" y="572.1" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">7</text>
+<circle cx="988.1" cy="411.3" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="988.1" y="415.3" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">8</text>
+<line x1="978.3" y1="479.9" x2="973.3" y2="496.9" stroke="#9fbf81" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="978.3" cy="479.9" r="2.5" fill="#9fbf81" stroke="none" stroke-width="1.5"/>
+<circle cx="973.3" cy="496.9" r="12" fill="#142522" stroke="#9fbf81" stroke-width="2"/>
+<text x="973.3" y="500.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">9</text>
+<line x1="1076.3" y1="479.9" x2="1100.3" y2="464.9" stroke="#c47a65" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="1076.3" cy="479.9" r="2.5" fill="#c47a65" stroke="none" stroke-width="1.5"/>
+<circle cx="1100.3" cy="464.9" r="12" fill="#142522" stroke="#c47a65" stroke-width="2"/>
+<text x="1100.3" y="468.9" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">10</text>
+<circle cx="645" cy="745" r="10" fill="#142522" stroke="#e5dbc3" stroke-width="1.5"/>
+<text x="645" y="749" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">1</text>
+<text x="665" y="750" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Portal từ Trúc Lâm</text>
+<text x="1145" y="750" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(0,25)</text>
+<circle cx="645" cy="777" r="10" fill="#142522" stroke="#83b7c2" stroke-width="1.5"/>
+<text x="645" y="781" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">2</text>
+<text x="665" y="782" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">cp_waste</text>
+<text x="1145" y="782" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(3,25)</text>
+<circle cx="645" cy="809" r="10" fill="#142522" stroke="#bfa16b" stroke-width="1.5"/>
+<text x="645" y="813" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">3</text>
+<text x="665" y="814" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Trace 1</text>
+<text x="1145" y="814" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(12,18)</text>
+<circle cx="645" cy="841" r="10" fill="#142522" stroke="#bfa16b" stroke-width="1.5"/>
+<text x="645" y="845" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">4</text>
+<text x="665" y="846" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Trace 2</text>
+<text x="1145" y="846" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(23,25)</text>
+<circle cx="645" cy="873" r="10" fill="#142522" stroke="#bfa16b" stroke-width="1.5"/>
+<text x="645" y="877" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">5</text>
+<text x="665" y="878" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Trace 3</text>
+<text x="1145" y="878" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(32,32)</text>
+<circle cx="645" cy="905" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="645" y="909" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">6</text>
+<text x="665" y="910" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Thiết Bì Trư</text>
+<text x="1145" y="910" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(14,30)</text>
+<circle cx="645" cy="937" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="645" y="941" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">7</text>
+<text x="665" y="942" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Thiết Bì Trư</text>
+<text x="1145" y="942" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(24,34)</text>
+<circle cx="645" cy="969" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="645" y="973" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">8</text>
+<text x="665" y="974" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Thiết Bì Trư</text>
+<text x="1145" y="974" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(34,18)</text>
+<circle cx="645" cy="1001" r="10" fill="#142522" stroke="#9fbf81" stroke-width="1.5"/>
+<text x="645" y="1005" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">9</text>
+<text x="665" y="1006" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Điểm thiền an toàn r=1</text>
+<text x="1145" y="1006" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(33,25)</text>
+<circle cx="645" cy="1033" r="10" fill="#142522" stroke="#c47a65" stroke-width="1.5"/>
+<text x="645" y="1037" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">10</text>
+<text x="665" y="1038" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Tâm đấu trường r=6</text>
+<text x="1145" y="1038" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(43,25)</text>
+<line x1="635" y1="1089" x2="1147" y2="1089" stroke="#bfa16b" stroke-width="1" stroke-dasharray=""/>
+<text x="635" y="1121" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#afc2b8" text-anchor="start">Thiền r=1; arena r=6, cách biên ít nhất 3 tile.</text>
+<text x="635" y="1148" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#afc2b8" text-anchor="start">Arena mở sau realm.qi_1; test đường đến thiền.</text>
+<text x="1210" y="170" font-family="DejaVu Sans" font-size="24" font-weight="700" fill="#f0d7a5" text-anchor="start">THANH VÂN PHONG</text>
+<text x="1720" y="170" font-family="DejaVu Sans" font-size="21" font-weight="400" fill="#a7bcb0" text-anchor="end">30×30</text>
+<rect x="1225" y="230" width="489.0" height="489.0" rx="0" fill="#31444d" stroke="#bfa16b" stroke-width="1"/>
+<line x1="1225.0" y1="230" x2="1225.0" y2="719.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="1228.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">0</text>
+<line x1="1388.0" y1="230" x2="1388.0" y2="719.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="1391.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">10</text>
+<line x1="1551.0" y1="230" x2="1551.0" y2="719.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="1554.0" y="222" font-family="DejaVu Sans" font-size="13" font-weight="400" fill="#d9ccad" text-anchor="start">20</text>
+<line x1="1225" y1="230.0" x2="1714.0" y2="230.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="1219" y="243.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">0</text>
+<line x1="1225" y1="393.0" x2="1714.0" y2="393.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="1219" y="406.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">10</text>
+<line x1="1225" y1="556.0" x2="1714.0" y2="556.0" stroke="#859b8a" stroke-width="0.65" stroke-dasharray="4 5"/>
+<text x="1219" y="569.0" font-family="DejaVu Sans" font-size="12" font-weight="400" fill="#d9ccad" text-anchor="end">20</text>
+<path d="M1477.65,710.85 L1477.65,433.75" stroke="#d7cca5" stroke-opacity=".35" stroke-width="48.900000000000006" stroke-dasharray="7 4" fill="none"/>
+<line x1="1477.65" y1="710.85" x2="1507.65" y2="706.85" stroke="#e5dbc3" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="1477.65" cy="710.85" r="2.5" fill="#e5dbc3" stroke="none" stroke-width="1.5"/>
+<circle cx="1507.65" cy="706.85" r="12" fill="#142522" stroke="#e5dbc3" stroke-width="2"/>
+<text x="1507.65" y="710.85" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">1</text>
+<line x1="1477.65" y1="661.95" x2="1443.65" y2="656.95" stroke="#83b7c2" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="1477.65" cy="661.95" r="2.5" fill="#83b7c2" stroke="none" stroke-width="1.5"/>
+<circle cx="1443.65" cy="656.95" r="12" fill="#142522" stroke="#83b7c2" stroke-width="2"/>
+<text x="1443.65" y="660.95" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">2</text>
+<line x1="1477.65" y1="433.75" x2="1445.65" y2="438.75" stroke="#bfa16b" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="1477.65" cy="433.75" r="2.5" fill="#bfa16b" stroke="none" stroke-width="1.5"/>
+<circle cx="1445.65" cy="438.75" r="12" fill="#142522" stroke="#bfa16b" stroke-width="2"/>
+<text x="1445.65" y="442.75" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">3</text>
+<line x1="1477.65" y1="401.15" x2="1509.65" y2="401.15" stroke="#83b7c2" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="1477.65" cy="401.15" r="2.5" fill="#83b7c2" stroke="none" stroke-width="1.5"/>
+<circle cx="1509.65" cy="401.15" r="12" fill="#142522" stroke="#83b7c2" stroke-width="2"/>
+<text x="1509.65" y="405.15" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">4</text>
+<line x1="1477.65" y1="335.95" x2="1448.65" y2="330.95" stroke="#bfa16b" stroke-width="1.5" stroke-dasharray=""/>
+<circle cx="1477.65" cy="335.95" r="2.5" fill="#bfa16b" stroke="none" stroke-width="1.5"/>
+<circle cx="1448.65" cy="330.95" r="12" fill="#142522" stroke="#bfa16b" stroke-width="2"/>
+<text x="1448.65" y="334.95" font-family="DejaVu Sans" font-size="12" font-weight="700" fill="#e5dbc3" text-anchor="middle">5</text>
+<circle cx="1220" cy="745" r="10" fill="#142522" stroke="#e5dbc3" stroke-width="1.5"/>
+<text x="1220" y="749" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">1</text>
+<text x="1240" y="750" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Lối lên núi</text>
+<text x="1720" y="750" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(15,29)</text>
+<circle cx="1220" cy="777" r="10" fill="#142522" stroke="#83b7c2" stroke-width="1.5"/>
+<text x="1220" y="781" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">2</text>
+<text x="1240" y="782" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">cp_peak</text>
+<text x="1720" y="782" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(15,26)</text>
+<circle cx="1220" cy="809" r="10" fill="#142522" stroke="#bfa16b" stroke-width="1.5"/>
+<text x="1220" y="813" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">3</text>
+<text x="1240" y="814" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Sân thử</text>
+<text x="1720" y="814" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(15,12)</text>
+<circle cx="1220" cy="841" r="10" fill="#142522" stroke="#83b7c2" stroke-width="1.5"/>
+<text x="1220" y="845" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">4</text>
+<text x="1240" y="846" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Chấp sự</text>
+<text x="1720" y="846" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(15,10)</text>
+<circle cx="1220" cy="873" r="10" fill="#142522" stroke="#bfa16b" stroke-width="1.5"/>
+<text x="1220" y="877" font-family="DejaVu Sans" font-size="11" font-weight="700" fill="#e5dbc3" text-anchor="middle">5</text>
+<text x="1240" y="878" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#e5dbc3" text-anchor="start">Đá thử linh căn</text>
+<text x="1720" y="878" font-family="DejaVu Sans" font-size="17" font-weight="400" fill="#d9ccad" text-anchor="end">(15,6)</text>
+<line x1="1210" y1="1089" x2="1722" y2="1089" stroke="#bfa16b" stroke-width="1" stroke-dasharray=""/>
+<text x="1210" y="1121" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#afc2b8" text-anchor="start">Không enemy / boss. Cổng núi cần report.</text>
+<text x="1210" y="1148" font-family="DejaVu Sans" font-size="16" font-weight="400" fill="#afc2b8" text-anchor="start">Đá chỉ inspect sau khi chấp sự cho phép.</text>
+<text x="60" y="1200" font-family="DejaVu Sans" font-size="18" font-weight="400" fill="#e0cfa3" text-anchor="start">Authority: 14 / 18 / 07. Plot không định nghĩa tường, collision, path hay số lượng asset.</text>
+</svg>

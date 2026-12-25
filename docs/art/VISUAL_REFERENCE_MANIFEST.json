@@ -1,0 +1,466 @@
+[
+  {
+    "reference_id": "VR01",
+    "path": "docs/art/references/concept/01_gameplay_target.png",
+    "name": "Gameplay benchmark / street slice",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "4840e236154630705500338c41216e7c2638a16bfa7db0133dedd604328f5830",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "01",
+      "04",
+      "04A",
+      "04D",
+      "04E",
+      "04J",
+      "04K–P",
+      "10",
+      "12G",
+      "17",
+      "20"
+    ],
+    "usage_note": "Style and gameplay target; camera, coordinates, HUD count, values and text derive from 10 / 17 / 20.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR02",
+    "path": "docs/art/references/concept/02_entry_flow.png",
+    "name": "Title / Continue / Create / D6",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1672,
+      941
+    ],
+    "sha256": "77c1bd1ff47940fccd7ed7ba67c9bbb2f8a6e28c7aa8381096470da05c4fa395",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "05",
+      "07",
+      "11",
+      "20"
+    ],
+    "usage_note": "Read composition only: save metadata and error variants from 07/20, D6 modifier and roll state from 05/11.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR03",
+    "path": "docs/art/references/concept/03_hud_dialogue.png",
+    "name": "HUD / dialogue / combat / settings",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1672,
+      941
+    ],
+    "sha256": "893d01782b586b3000324ada0134e9b3982a73d35d92438a924a38c630c65159",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "06",
+      "12",
+      "17",
+      "20"
+    ],
+    "usage_note": "Chinese labels, illustrative stats, level badge, skill/pill pictures and settings rows are non-normative; use exact Vietnamese text and 06/17/20.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR04",
+    "path": "docs/art/references/concept/04_inventory_merchant.png",
+    "name": "Inventory / stats / merchant / icons",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1672,
+      941
+    ],
+    "sha256": "3956c3fc7eab55e7a2066e0bacd079279da30e5475f13f21190b2ae0bcfebe9d",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "05",
+      "15",
+      "17",
+      "20"
+    ],
+    "usage_note": "Bag and vendor sample show extra items, illustrative prices, stats and level/sect metadata; ignore. BR ten-icon art direction only; data from 05/15/20.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR05",
+    "path": "docs/art/references/concept/05_cultivation_system.png",
+    "name": "Cultivation / meditation / H system",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1672,
+      941
+    ],
+    "sha256": "8299ae01a8c059ea96992e348b673f08f27ce43a086e20c1153c6267f4bbc19b",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "01",
+      "02",
+      "16",
+      "17",
+      "20"
+    ],
+    "usage_note": "Only mortal→qi_1, manual and mq_04 etc; no extra tabs, stats or abilities; UI state from 16/17/20.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR06",
+    "path": "docs/art/references/concept/06_character_identity.png",
+    "name": "Hai archetype cố định / turnaround / portrait",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "ef7998c0c01fbb8d35eece0df565ab3722da0f001fe2e3071a9759048154b01e",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "04B",
+      "04C",
+      "05",
+      "11",
+      "20"
+    ],
+    "usage_note": "Original two-character identity concept; views/costume not final rig, no actual sprite.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR07",
+    "path": "docs/art/references/concept/07_npc_enemies.png",
+    "name": "NPC quan trọng / enemy silhouettes",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "ef6c3e99680f29444a04683ecfca141b8e183b206d58e7de1225ae16bbffda43",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "02",
+      "04",
+      "12D",
+      "12G",
+      "14"
+    ],
+    "usage_note": "NPC/enemy silhouettes and role language; roster, size and spawn count from 02/12D/14.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR08",
+    "path": "docs/art/references/concept/08_township_art.png",
+    "name": "Thanh Khê: diện mạo district",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "f8bc8ffaf5f59dad1cd2b329e5a0ac35e7c744e59dccaf2a1e565088c7dce765",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "04D",
+      "04E",
+      "04K–P",
+      "12A–I"
+    ],
+    "usage_note": "Use environment/style and material only; perspective is cinematic in some views; actual gameplay camera fixed 2:1 per 10.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR09",
+    "path": "docs/art/references/concept/09_interiors_modules.png",
+    "name": "Interior / modular materials",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1536,
+      1024
+    ],
+    "sha256": "ed7eab6f250d8accdd9d904c0a6fac293e755b425336fd1a19c233fe9365a954",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "04D",
+      "04I",
+      "04K",
+      "04L",
+      "04O",
+      "12E",
+      "12G",
+      "12H"
+    ],
+    "usage_note": "Four rooms plus modular roof/wall/floor/props; no crafting/storage/gathering.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR10",
+    "path": "docs/art/references/concept/10_biomes_boss_peak.png",
+    "name": "Trúc Lâm / Bãi Hoang / boss / Thanh Vân Phong",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "b0fcd20a2c05ffad285ddcf2fa19e382eef41b6d5ff61ecb3182d1b017617738",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "06",
+      "14",
+      "18",
+      "20"
+    ],
+    "usage_note": "Visual zone look only; some perspective differs from 2:1; warning shape is illustrative; exact geometry, anchors, gate per 06/14/18.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR11",
+    "path": "docs/art/references/concept/11_combat_motion_vfx.png",
+    "name": "Skill / dodge / telegraph / thiền",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "9c16a8e7e1f2c763ac0a62207b335fac7e83337327ba282f135695ad32eb0ce8",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "04C",
+      "04F",
+      "06",
+      "13",
+      "14",
+      "16",
+      "20"
+    ],
+    "usage_note": "VFX pose, color and read hierarchy; not timing/shape/damage/animation atlas.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR12",
+    "path": "docs/art/references/concept/12_cinematic_storyboard.png",
+    "name": "Storyboard 6 nhịp mở đầu",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      2172,
+      724
+    ],
+    "sha256": "b09f40483e6104ffb07359ed43e1671848f87aa10b8a04de2b1b668075ae2c55",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "02",
+      "04H",
+      "11"
+    ],
+    "usage_note": "Six illustrations as story concept; no extra storyline; use 02/04H/11; adapt identity/avoid false D6 commit.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR13",
+    "path": "docs/art/references/concept/13_animation_pose_study.png",
+    "name": "Animation key poses và 8-way facing",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "8e31d8d66843e085022d931f9341db152a0f7855ef349ab9b67517376963c2ef",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "04B",
+      "04C",
+      "06",
+      "10",
+      "20"
+    ],
+    "usage_note": "Eight facing and key pose sketch; 128 slots + 2 meditation, no duplicate sword, no root motion. Exact animation contract 04C/06/20.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR14",
+    "path": "docs/art/references/concept/14_ui_terminal_states.png",
+    "name": "SaveSlot states, death, retry và chapter complete",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1672,
+      941
+    ],
+    "sha256": "c051b5a5890bc4189397cc0d15b09b3bd0d1e3e1ef4f6020a9220fe593848019",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "07",
+      "11",
+      "17",
+      "18",
+      "20"
+    ],
+    "usage_note": "Error card/overlay layouts only; ignore generated level, location and sample metadata; exact state handling 07/17/18/20.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "VR15",
+    "path": "docs/art/references/concept/15_remaining_interiors.png",
+    "name": "Bốn interior còn lại: quán trà, học đường, xưởng gốm, cổ miếu",
+    "kind": "AI-assisted concept board",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1774,
+      887
+    ],
+    "sha256": "b8bfd3850ebfaabb0d10b96052b7a9bdd08fcdcffdb30d26432063b8ecbced7c",
+    "source": "Original AI-assisted concept via ChatGPT image generation",
+    "authority_documents": [
+      "12E",
+      "12F",
+      "12G",
+      "12H",
+      "04D",
+      "04K",
+      "04O"
+    ],
+    "usage_note": "Four interior looks; full 8-room contract per 12E; no crafting, loot or extra merchant.",
+    "license_or_provenance_review_pending": true
+  },
+  {
+    "reference_id": "CB01",
+    "path": "docs/art/references/technical/CB01_logical_combat_geometry.png",
+    "name": "Logical geometry và projected telegraph",
+    "kind": "technical schematic",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1800,
+      1290
+    ],
+    "sha256": "b9d9cec8e9617be445fa7b87b029be887acfdec933142367784ae5d549b64cd2",
+    "source": "Original vector diagram constructed from supplied specifications",
+    "authority_documents": [
+      "06",
+      "10",
+      "14",
+      "20"
+    ],
+    "usage_note": "Normalized pair diagrams; shape math 06/14. Scale per panel; not runtime screenshot or damage data.",
+    "license_or_provenance_review_pending": true,
+    "editable_source_path": "docs/art/references/technical/CB01_logical_combat_geometry.svg",
+    "editable_source_sha256": "5571bf5629d08751d12cd6d24fd7273ff2c8e6c85facf91db387a7b861994997"
+  },
+  {
+    "reference_id": "TK01",
+    "path": "docs/art/references/technical/TK01_logical_layout.png",
+    "name": "Thanh Khê logical layout",
+    "kind": "technical schematic",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1800,
+      1390
+    ],
+    "sha256": "fbb44610ddc3d78ce0b51d438df7f6726fa15c12d5f66974f2d00c11a9add010",
+    "source": "Original vector diagram constructed from supplied specifications",
+    "authority_documents": [
+      "12B",
+      "12C",
+      "12E",
+      "20"
+    ],
+    "usage_note": "Logical zoning envelopes + anchors from 12B; schematic roads/stream, not collision.",
+    "license_or_provenance_review_pending": true,
+    "editable_source_path": "docs/art/references/technical/TK01_logical_layout.svg",
+    "editable_source_sha256": "7d470b3dee6093b2d7b8858bb57b390c22771bbfbe03fdfd2a20fc4750b203e3"
+  },
+  {
+    "reference_id": "TK02",
+    "path": "docs/art/references/technical/TK02_hunting_peak_layout.png",
+    "name": "Trúc Lâm / Bãi Hoang / peak logical anchors",
+    "kind": "technical schematic",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1800,
+      1250
+    ],
+    "sha256": "770802a69f115d7fd6a257670cf0c2586c2702dfbcab8a2b1da2c1260e47f8df",
+    "source": "Original vector diagram constructed from supplied specifications",
+    "authority_documents": [
+      "07",
+      "14",
+      "18"
+    ],
+    "usage_note": "Logical plot of 14/18 anchors; not walkable geometry.",
+    "license_or_provenance_review_pending": true,
+    "editable_source_path": "docs/art/references/technical/TK02_hunting_peak_layout.svg",
+    "editable_source_sha256": "3108400e7989eebadd21762ccd2d5a53be7f9325acd04e630a9d429a6e7306f7"
+  },
+  {
+    "reference_id": "UI01",
+    "path": "docs/art/references/technical/UI01_hud_anchor_contract.png",
+    "name": "HUD 1920×1080 anchor contract",
+    "kind": "technical schematic",
+    "status": "REVIEW_CANDIDATE",
+    "runtime_use": false,
+    "golden_reference_approved": false,
+    "dimensions_px": [
+      1920,
+      1080
+    ],
+    "sha256": "0728cff96f508e666743a39bb5f9a9122320240561f9fc960127f50d6fa15e19",
+    "source": "Original vector diagram constructed from supplied specifications",
+    "authority_documents": [
+      "06",
+      "17",
+      "20"
+    ],
+    "usage_note": "Layout anchor schematic; example values and component sizes illustrative except minimap 220×220 baseline.",
+    "license_or_provenance_review_pending": true,
+    "editable_source_path": "docs/art/references/technical/UI01_hud_anchor_contract.svg",
+    "editable_source_sha256": "6c9499dcabfb762333343ca1d3109efbeef843d5faaaf1fa312ea134bf9347a4"
+  }
+]

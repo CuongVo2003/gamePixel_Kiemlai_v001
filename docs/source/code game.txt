@@ -1,0 +1,2509 @@
+Khi dùng Codex để phát triển game RPG 2.5D, bạn nên sử dụng thuật ngữ chuyên ngành Game Development thay vì mô tả bằng ngôn ngữ thông thường.
+
+Điều này rất hữu ích vì Codex sẽ hiểu chính xác bạn đang yêu cầu:
+- Loại đồ họa nào (Pixel Art, 2.5D, Isometric).
+- Cách nhân vật di chuyển (8-directional movement).
+- Cách tạo animation (Sprite Sheet, Frame Animation).
+- Cách tổ chức bản đồ (Tilemap, Layer, Collision).
+- Cách chiến đấu (Combat System, Hitbox, Hurtbox).
+- Cách quản lý nhân vật, quái vật, vật phẩm (Entity, NPC, Loot System).
+Mình sẽ tổng hợp thành một Game Development Terminology Cheat Sheet để bạn có thể copy thẳng vào Codex, hạn chế phải giải thích dài dòng.
+1. Thuật ngữ đồ họa và phong cách game
+18
+Thuật ngữ	Ý nghĩa
+2.5D	Game 2D có cảm giác không gian 3D
+Isometric	Góc nhìn giả lập 3D dạng đồng trục
+Orthographic	Camera không phối cảnh, không có hiệu ứng xa gần
+Top-down	Góc nhìn từ trên xuống
+Three-quarter view	Góc nhìn chéo 3/4
+Pixel Art	Đồ họa pixel
+HD-2D	Phối hợp nhân vật 2D và môi trường 3D
+Parallax Scrolling	Các lớp nền di chuyển với tốc độ khác nhau
+Depth Sorting	Sắp xếp đối tượng theo chiều sâu
+Y-Sorting	Sắp xếp vật thể dựa trên tọa độ Y
+Occlusion	Vật thể che khuất nhân vật
+Sprite	Hình ảnh 2D của nhân vật hoặc vật thể
+Sprite Atlas	Tập hợp nhiều sprite trong một texture
+Lưu ý: 2.5D không phải một phong cách duy nhất. Nếu bạn muốn RPG có nhân vật pixel art, bản đồ nhìn chéo và nhân vật di chuyển theo nhiều hướng thì nên mô tả là:
+
+Isometric 2.5D Pixel Art RPG
+2. Animation và Sprite – phần rất quan trọng
+21
+Đây là nhóm thuật ngữ bạn nên nắm rõ nhất.
+Thuật ngữ	Ý nghĩa
+Sprite Sheet	Ảnh chứa nhiều frame animation
+Sprite Atlas	Kho sprite được đóng gói
+Animation Frames	Các khung hình animation
+Frame-by-Frame Animation	Hoạt ảnh thay đổi từng khung
+Full Sprite Sheet	Bộ sprite sheet đầy đủ
+Idle Animation	Đứng yên
+Walk Cycle	Chu kỳ đi bộ
+Run Cycle	Chu kỳ chạy
+Attack Animation	Hoạt ảnh tấn công
+Hit Reaction	Hoạt ảnh bị đánh
+Death Animation	Hoạt ảnh chết
+Dodge Roll	Lộn né
+Cast Animation	Thi triển kỹ năng
+Animation State Machine	Máy trạng thái animation
+Animation Blend	Pha trộn animation
+Animation Transition	Chuyển đổi giữa các animation
+Frame Rate (FPS)	Tốc độ khung hình
+Animation Loop	Lặp animation
+Root Motion	Chuyển động được điều khiển bởi animation
+Directional Animation	Animation theo hướng di chuyển
+Một số thuật ngữ nâng cao:
+- 4-Directional Sprite Animation: Animation 4 hướng.
+- 8-Directional Sprite Animation: Animation 8 hướng.
+- Sprite Sheet Slicing: Cắt sprite sheet thành từng frame.
+- Animation Events: Sự kiện kích hoạt tại frame nhất định.
+- Onion Skinning: Hiển thị frame trước/sau khi chỉnh animation.
+Ví dụ: Khi nhân vật chạy sang trái, Codex cần hiểu phải sử dụng animation chạy hướng trái, không chỉ lật ảnh nhân vật một cách tùy tiện.
+3. Map, World và Environment
+18
+Thuật ngữ	Ý nghĩa
+Tilemap	Bản đồ ghép từ các ô
+Tileset	Bộ hình ảnh các ô bản đồ
+Isometric Tilemap	Tilemap góc nhìn isometric
+Grid-based World	Thế giới dựa trên lưới
+Free Movement	Di chuyển tự do
+Collision Map	Bản đồ va chạm
+Navigation Mesh (NavMesh)	Vùng có thể di chuyển
+Pathfinding	Tìm đường
+A* Algorithm	Thuật toán tìm đường A-star
+World Layer	Lớp thế giới
+Foreground	Tiền cảnh
+Background	Hậu cảnh
+Ground Layer	Lớp mặt đất
+Object Layer	Lớp vật thể
+Decoration Layer	Lớp trang trí
+Z-Index	Thứ tự hiển thị
+Y-Sorting	Xếp lớp theo tọa độ Y
+Parallax Background	Nền chuyển động nhiều lớp
+Fog of War	Sương mù che khuất bản đồ
+Procedural Generation	Sinh bản đồ tự động
+World Streaming	Tải bản đồ theo khu vực
+4. Character Controller và Movement
+Thuật ngữ	Ý nghĩa
+Character Controller	Bộ điều khiển nhân vật
+Player Controller	Điều khiển người chơi
+NPC Controller	Điều khiển NPC
+4-Way Movement	Di chuyển 4 hướng
+8-Way Movement	Di chuyển 8 hướng
+Diagonal Movement	Di chuyển chéo
+Input Mapping	Ánh xạ phím điều khiển
+Movement Speed	Tốc độ di chuyển
+Acceleration	Gia tốc
+Deceleration	Giảm tốc
+Knockback	Bị đẩy lùi
+Dash	Lướt nhanh
+Dodge	Né đòn
+Stamina	Thể lực
+State Machine	Máy trạng thái
+Rigidbody	Thành phần vật lý
+Collider	Vùng va chạm
+Trigger	Vùng kích hoạt sự kiện
+Hitbox	Vùng gây sát thương
+Hurtbox	Vùng nhận sát thương
+5. Combat System – Hệ thống chiến đấu
+21
+Thuật ngữ	Ý nghĩa
+Combat System	Hệ thống chiến đấu
+Real-time Combat	Chiến đấu thời gian thực
+Turn-based Combat	Chiến đấu theo lượt
+Melee Attack	Đánh cận chiến
+Ranged Attack	Đánh tầm xa
+Skill System	Hệ thống kỹ năng
+Cooldown	Thời gian hồi chiêu
+Damage Calculation	Tính sát thương
+Critical Hit	Đòn chí mạng
+Damage Over Time (DoT)	Sát thương theo thời gian
+Area of Effect (AoE)	Sát thương diện rộng
+Projectile	Đạn/vật thể phóng
+Combat Feedback	Phản hồi khi chiến đấu
+Screen Shake	Rung màn hình
+Hit Stop	Khựng hình khi trúng đòn
+Particle System	Hiệu ứng hạt
+Buff / Debuff	Tăng/giảm trạng thái
+Aggro	Mức độ thu hút kẻ địch
+Boss AI	AI của Boss
+Enemy AI	AI của quái vật
+6. RPG System – Hệ thống nhập vai
+19
+Thuật ngữ	Ý nghĩa
+Character Stats	Chỉ số nhân vật
+Leveling System	Hệ thống lên cấp
+Experience Points (EXP/XP)	Kinh nghiệm
+Skill Tree	Cây kỹ năng
+Talent System	Hệ thống thiên phú
+Inventory System	Túi đồ
+Equipment System	Trang bị
+Loot System	Hệ thống rơi vật phẩm
+Item Rarity	Độ hiếm vật phẩm
+Crafting System	Chế tạo
+Quest System	Nhiệm vụ
+Dialogue System	Hội thoại
+NPC Interaction	Tương tác NPC
+Reputation System	Danh tiếng
+Faction System	Phe phái
+Save/Load System	Lưu và tải game
+Checkpoint	Điểm lưu tiến trình
+Achievement	Thành tựu
+Game Economy	Kinh tế trong game
+Procedural Loot	Sinh vật phẩm ngẫu nhiên
+7. Camera và hiệu ứng hình ảnh
+Thuật ngữ	Ý nghĩa
+Orthographic Camera	Camera không phối cảnh
+Perspective Camera	Camera phối cảnh
+Follow Camera	Camera theo nhân vật
+Camera Smoothing	Làm mượt camera
+Camera Dead Zone	Vùng nhân vật di chuyển mà camera chưa cần theo
+Camera Bounds	Giới hạn camera
+Camera Zoom	Phóng to/thu nhỏ
+Screen Shake	Rung màn hình
+Post Processing	Hậu kỳ hình ảnh
+Bloom	Hiệu ứng phát sáng
+Color Grading	Điều chỉnh màu sắc
+Ambient Occlusion	Bóng che môi trường
+Dynamic Lighting	Ánh sáng động
+Shadow Mapping	Tạo bóng
+Day-Night Cycle	Chu kỳ ngày đêm
+Weather System	Hệ thống thời tiết
+8. Những thuật ngữ tối ưu và kiến trúc game
+Đây là nhóm quan trọng khi yêu cầu Codex viết code, tránh tình trạng code phình to và khó bảo trì.
+Thuật ngữ	Ý nghĩa
+Game Loop	Vòng lặp game
+Fixed Update	Vòng cập nhật vật lý cố định
+Delta Time	Thời gian giữa các frame
+Entity Component System (ECS)	Kiến trúc Entity-Component-System
+Object Pooling	Tái sử dụng đối tượng
+Asset Pipeline	Quy trình xử lý tài nguyên
+Asset Bundling	Đóng gói tài nguyên
+Scene Management	Quản lý màn chơi
+Event-Driven Architecture	Kiến trúc hướng sự kiện
+Data-Driven Design	Thiết kế điều khiển bằng dữ liệu
+Modular Architecture	Kiến trúc module
+State Management	Quản lý trạng thái
+Async Loading	Tải bất đồng bộ
+Level Streaming	Tải màn chơi theo khu vực
+Draw Call Batching	Gom lệnh vẽ
+Texture Compression	Nén texture
+Frustum Culling	Loại bỏ đối tượng ngoài góc nhìn
+Level of Detail (LOD)	Mức độ chi tiết
+Profiling	Đo hiệu năng
+Memory Management	Quản lý bộ nhớ
+9. Bộ từ khóa nên sử dụng trong Codex
+Thay vì nhớ toàn bộ 100 thuật ngữ, bạn có thể sử dụng những cụm từ dưới đây làm quy chuẩn cho dự án.
+Visual Style
+
+Phong cách đồ họa
+
+Isometric 2.5D Pixel Art RPG
+
+Character Animation
+
+Nhân vật và hoạt ảnh
+
+Full Directional Sprite Sheet, 8-Directional Animation, Frame-by-Frame Animation, Animation State Machine
+
+World Design
+
+Thiết kế thế giới
+
+Isometric Tilemap, Layered Environment, Y-Sorting, Collision Map, A* Pathfinding
+
+Character Control
+
+Điều khiển
+
+8-Way Movement, Character Controller, Input Mapping, Collision Detection
+
+Combat
+
+Chiến đấu
+
+Real-Time Combat, Hitbox, Hurtbox, Damage Calculation, Combat Feedback
+
+RPG Mechanics
+
+Cơ chế nhập vai
+
+Character Stats, Inventory, Equipment, Skill Tree, Quest System, Loot System
+10. Prompt mẫu cho Codex
+Đây là ví dụ sử dụng thuật ngữ chuyên ngành để tránh phải giải thích lại nhiều lần.
+Develop an Isometric 2.5D Pixel Art RPG.
+Visual Direction
+- Isometric three-quarter view.
+- Orthographic camera.
+- Consistent pixel art resolution and pixel density.
+- Layered environment with Y-Sorting and Occlusion.
+- Isometric Tilemap for world construction.
+Character System
+- 8-directional movement.
+- Full directional sprite sheet support.
+- Frame-by-frame animation.
+- Animation State Machine.
+- Animation states: Idle, Walk, Run, Attack, Hit, Death, Dodge, Cast.
+- Separate animation sets for each direction.
+- Sprite Sheet Slicing with configurable frame dimensions.
+World System
+- Tilemap and Tileset architecture.
+- Ground, Object, Foreground and Decoration layers.
+- Collision Map.
+- A* Pathfinding.
+- NPC navigation and interaction.
+- Camera Follow with smoothing and bounds.
+Gameplay
+- Real-time Combat System.
+- Hitbox and Hurtbox.
+- Damage Calculation.
+- Character Stats and Leveling.
+- Inventory, Equipment and Loot System.
+- Skill Tree and Quest System.
+Architecture
+- Modular Architecture.
+- Data-Driven Design.
+- Separate gameplay systems from rendering.
+- Reusable components.
+- Configurable animation and character data.
+- No hardcoded sprite frame indices across gameplay systems.
+Before implementation, inspect the project structure and propose an architecture. Do not generate placeholder assets when real sprite assets are required. Clearly identify missing assets and their specifications.
+11. Một lưu ý quan trọng: thuật ngữ không thay thế đặc tả kỹ thuật
+Ví dụ, bạn yêu cầu:
+
+Full 8-Directional Sprite Sheet
+
+Codex vẫn chưa biết:
+- Mỗi frame kích thước bao nhiêu?
+- Có bao nhiêu frame cho mỗi animation?
+- Hàng nào là Idle, hàng nào là Walk?
+- Thứ tự 8 hướng là gì?
+- Nền trong suốt hay nền trắng?
+- Sprite có cùng kích thước không?
+Một đặc tả tốt hơn sẽ là:
+
+8 directions × 6 animation states × 8 frames per state, 64x64 pixels per frame, transparent PNG, consistent character pivot and origin.
+
+Đây là lý do tôi khuyên bạn tạo một Asset Specification ngay từ đầu.
+
+Tham khảo thêm:
+- Unity – 2D Game Perspectives.
+- Sprite Sheets và Directional Animation.
+- Isometric Sprite Sheet Guide.
+Tôi muốn xác định một điểm trước khi đi sâu hơn
+Bạn đang muốn phát triển RPG theo hướng nào?
+1. Góc nhìn và phong cách
+Isometric 2.5DNhìn chéo, bản đồ có chiều sâu, di chuyển nhiều hướng.Top-down 2DNhìn từ trên xuống, kiểu RPG cổ điển.HD-2DNhân vật 2D, môi trường 3D, ánh sáng và chiều sâu.
+2. Game Engine
+Godot 4
+Unity
+Web Game (TypeScript)
+Chưa quyết định
+3. Cơ chế chiến đấu
+Action RPG – đánh thời gian thực
+Turn-based – đánh theo lượt
+Hybrid – kết hợp
+Xác nhận định hướng
+Từ lựa chọn này, chúng ta có thể xây dựng một bộ Codex Game Development Dictionary dùng xuyên suốt dự án, giúp bạn giao tiếp với Codex bằng các câu lệnh ngắn nhưng chính xác.
+vậy nếu muốn dựng 1 con game single player, nội dung về vạn đạo tu tiên, làm 1 chương đơn giản về phàm nhân ( xoay quanh 1 nhân vật xuyên không có hệ thống, được triệu hồi ở Đại lục tu tiên) khi ở bản menu chức năng ( chỗ lưu dữ liệu cài đặt các thứ) nhấn nút chơi mới thì sẽ có 1 cinema 2d về nội dung tà phái đấu chính phái rồi vào game sẽ hiển thị 1 giao diện để người chơi lắc lục giác để random thuộc tính, linh căn, v.v nội dung của truyện tu tiên cơ bản trung quốc, khi lắc xong sẽ được xuất hiện ở Thanh Khê thôn ( map phàm nhân) là một ngôi làng có trưởng làng, dân làng có các hướng đi sang map farm quái, AI nhỏ rồi theo cốt truyện tới tông môn Thanh Vân Phong. Game theo kiểu 2.5d lối đánh như game RGP MMO, cốt truyện sâu nhưng chỉ làm phần đầu. hệ thống UI HUD sẽ bao gồm trang bị, công pháp, Độ kiếp ( những mục này trình bày kiểu 2d )
+Thì theo bạn nếu trình bày sang thuật ngữ chuyên ngành game sẽ mô tả sao để codex hiểu?
+Mình hiểu ý tưởng của bạn. Đây không đơn thuần là một game RPG 2.5D, mà có thể định nghĩa thành:
+
+Single-player Isometric 2.5D Action RPG – Xianxia Cultivation / Isekai Progression RPG.
+
+Trong đó:
+- Xianxia: Thế giới tu tiên, linh căn, công pháp, tông môn, độ kiếp.
+- Isekai / Transmigration: Nhân vật xuyên không đến thế giới khác.
+- System-based Progression: Nhân vật sở hữu hệ thống hỗ trợ tu luyện.
+- Action RPG: Điều khiển nhân vật chiến đấu thời gian thực.
+- MMO-inspired Gameplay: Lối đánh, HUD, nhiệm vụ và tiến trình giống MMORPG nhưng chỉ có một người chơi.
+- Narrative-driven: Cốt truyện và NPC là trọng tâm.
+Điểm quan trọng là bạn không nên yêu cầu Codex tạo toàn bộ game trong một prompt. Hãy đưa cho nó một Game Design Document (GDD), sau đó chia thành các Epic và Milestone. Như vậy sẽ tránh việc Codex tự ý phát triển sai cốt truyện, UI và kiến trúc.
+
+Dưới đây là cách mình chuyển ý tưởng của bạn thành ngôn ngữ chuyên ngành.
+1. Định nghĩa tổng thể game
+19
+Vạn Đạo Tu Tiên
+Working Title · Single-player 2.5D Action RPG
+Hạng mục	Đặc tả
+Genre	Action RPG / Xianxia RPG
+Subgenre	Isekai / Cultivation / Narrative-driven
+Camera	Isometric / 3-Quarter View
+Visual	2.5D Pixel Art hoặc Stylized 2D
+Combat	Real-time Action Combat
+Gameplay	MMO-inspired Single-player
+World	Hub-based / Zone-based World
+Progression	Cultivation & Character Progression
+Story	Chapter-based Narrative
+Platform	PC trước tiên
+Mình đề xuất sử dụng cấu trúc Hub-based World + Connected Combat Zones.
+
+Nghĩa là Thanh Khê thôn đóng vai trò Hub chính, từ đây người chơi đi đến khu vực săn quái, nhiệm vụ, hang động, sau đó tiếp tục đến Thanh Vân Phong.
+
+Không cần tạo một Open World khổng lồ ngay từ đầu.
+2. Chuyển cốt truyện thành thuật ngữ chuyên ngành
+Mình sẽ chia chương đầu thành 6 giai đoạn.
+Prologue – Faction War Cinematic
+
+Mở đầu bằng cuộc chiến giữa Chính phái và Tà phái. Giới thiệu thế giới tu tiên, biến cố và nguyên nhân nhân vật xuyên không.
+
+Thuật ngữ: 2D Story Cinematic, Cutscene, Narrative Sequence, Camera Pan, Parallax Animation.
+Character Creation – Thiên phú khởi nguyên
+
+Người chơi lắc xúc xắc lục giác để ngẫu nhiên hóa thuộc tính, linh căn, tư chất, thể chất và thiên phú.
+
+Thuật ngữ: Character Creation, RNG Attribute Generation, Hexagonal Dice Roll, Weighted Randomization, Character Archetype.
+Chapter 1 – Thanh Khê thôn
+
+Nhân vật xuất hiện ở làng phàm nhân, gặp trưởng làng, dân làng và bắt đầu tìm hiểu thế giới.
+
+Thuật ngữ: Starting Hub, NPC Interaction, Dialogue Tree, Quest Giver, Tutorial Quest.
+Combat Tutorial – Khu vực săn yêu thú
+
+Người chơi rời làng để săn quái, thu thập tài nguyên, thử nghiệm hệ thống chiến đấu và nhận nhiệm vụ.
+
+Thuật ngữ: Combat Zone, Enemy AI, Mob Spawning, Loot Table, Resource Gathering, Combat Tutorial.
+Sect Recruitment – Thanh Vân Phong
+
+Người chơi hoàn thành chuỗi nhiệm vụ, gặp người tu tiên, được kiểm tra linh căn và mở ra con đường nhập môn.
+
+Thuật ngữ: Main Quest Chain, Narrative Progression, Faction Introduction, Sect Recruitment, Chapter Transition.
+Chapter Finale – Phàm nhân nhập đạo
+
+Kết thúc chương đầu bằng việc người chơi chính thức bước chân vào con đường tu tiên, mở ra chương tiếp theo.
+
+Thuật ngữ: Chapter Completion, Progression Unlock, Save Checkpoint, Narrative Cliffhanger.
+3. Character Creation – Hệ thống lắc thiên phú
+Đây là một trong những tính năng đặc trưng nhất của game. Mình đề xuất thiết kế nó thành một hệ thống độc lập, không phải một form tạo nhân vật thông thường.
+11
+Tên chuyên ngành:
+
+RNG-based Character Generation System + Cultivation Talent System.
+
+Các thuật ngữ cần sử dụng:
+Thuật ngữ	Ý nghĩa
+Character Creation	Khởi tạo nhân vật
+RNG	Bộ sinh số ngẫu nhiên
+D6 Dice Roll	Tung xúc xắc 6 mặt
+Weighted Random	Random có trọng số
+Attribute Generation	Sinh chỉ số
+Spiritual Root	Linh căn
+Five Elemental Roots	Ngũ hành linh căn
+Dual Spiritual Roots	Song linh căn
+Heavenly Spiritual Root	Thiên linh căn
+Innate Talent	Thiên phú bẩm sinh
+Physique	Thể chất
+Fate / Destiny	Mệnh cách
+Rarity Tier	Cấp độ hiếm
+Reroll Mechanic	Cơ chế lắc lại
+Random Seed	Hạt giống ngẫu nhiên
+Character Profile	Hồ sơ nhân vật
+Cấu trúc thuộc tính mình đề xuất
+Thiên phú khởi nguyên
+Minh họa giao diện Character Creation
+D6
+LỤC ĐẠO THIÊN MỆNH
+
+Lắc xúc xắc để xác định thiên phú
+01
+Ngũ hành
+
+Linh căn
+02
+Thiên phú
+
+Tư chất
+03
+Thể chất
+
+Căn cốt
+04
+Ngộ tính
+
+Tu luyện
+05
+Khí vận
+
+Vận mệnh
+06
+Mệnh cách
+
+Đặc tính
+Minh họa cơ chế, chưa phải luật game cuối cùng
+Kết quả sau khi khởi tạo
+- Linh căn: Ngẫu nhiên theo bảng trọng số.
+- Căn cốt: Ảnh hưởng sức khỏe và thể chất.
+- Ngộ tính: Ảnh hưởng tốc độ lĩnh hội công pháp.
+- Khí vận: Ảnh hưởng sự kiện và cơ hội.
+- Mệnh cách: Nội tại đặc biệt.
+Một lưu ý nhỏ về thuật ngữ: nếu bạn nói lắc một viên xúc xắc có 6 mặt thì hãy dùng D6 Dice Roll, vì xúc xắc thông thường có hình khối lập phương, không phải hình lục giác phẳng. Nếu muốn giao diện lục giác sáu cạnh thì dùng Hexagonal UI / Hexagonal Attribute Wheel.
+
+Mình đề xuất: Cho phép người chơi lắc từng hạng mục hoặc lắc toàn bộ, có hiệu ứng animation, âm thanh, kết quả và cấp độ hiếm. Kết quả được lưu cố định vào Character Profile sau khi xác nhận, không tự thay đổi mỗi lần tải game.
+4. Hệ thống bản đồ và thế giới
+Bạn nên sử dụng thuật ngữ:
+
+Hub-based World Architecture + Connected Exploration Zones.
+
+Cấu trúc bản đồ:
+Thanh Khê thôn
+
+Starting Hub / Safe Zone
+NPC · Quest · Shop · Dialogue
+World Transition / Exit Gate
+Rừng Trúc
+
+Combat Zone
+
+Yêu thú · Tài nguyên
+Bãi Hoang
+
+Hunting Zone
+
+Quái vật · Mini Boss
+Main Quest Progression
+Thanh Vân Phong
+
+Sect Hub / Progression Area
+Sect Recruitment · Cultivation · Training
+Cách gọi các thành phần
+Thành phần	Thuật ngữ
+Làng phàm nhân	Starting Hub
+Rừng săn quái	Combat Zone
+Khu vực thu thập	Resource Gathering Zone
+Cổng chuyển map	World Transition Gate
+Bản đồ thế giới	World Map
+Khu vực an toàn	Safe Zone
+Khu vực có quái	Hostile Zone
+Quái thường	Regular Mob
+Quái tinh anh	Elite Mob
+Boss khu vực	Field Boss
+Trưởng làng	Quest Giver NPC
+Dân làng	Ambient NPC
+Người bán hàng	Merchant NPC
+NPC có cốt truyện	Story NPC
+Với NPC, nên phân biệt ba loại:
+1. Ambient NPC: Dân làng có hoạt động đời thường, đi lại, trò chuyện.
+2. Interactive NPC: Có thể tương tác, nhận nhiệm vụ, mua bán.
+3. Story NPC: Có hội thoại và vai trò trong tuyến truyện chính.
+Đừng yêu cầu tất cả NPC đều có AI phức tạp. Với chương đầu, chỉ cần NPC Behavior State Machine gồm Idle, Patrol, Wander, Interact và Dialogue là đủ.
+5. Combat System – Chiến đấu giống MMORPG
+17
+Định nghĩa:
+
+MMORPG-inspired Real-time Action Combat System (Single-player).
+
+Bạn có thể sử dụng bộ thuật ngữ:
+Thuật ngữ	Ý nghĩa
+Player Character Controller	Điều khiển nhân vật
+Target Lock	Khóa mục tiêu
+Soft Targeting	Chọn mục tiêu mềm
+Basic Attack	Đánh thường
+Skill Hotbar	Thanh kỹ năng
+Skill Cooldown	Hồi chiêu
+Cast Time	Thời gian niệm phép
+Channeling	Duy trì thi triển
+Combo System	Chuỗi đòn liên hoàn
+Dodge / Dash	Né / lướt
+Aggro System	Quản lý mục tiêu quái
+Enemy AI	AI kẻ địch
+Spawn Controller	Quản lý sinh quái
+Loot Drop	Rơi vật phẩm
+Combat State Machine	Trạng thái chiến đấu
+Lời khuyên về gameplay: Nên xây dựng hệ thống chiến đấu theo hướng điều khiển trực tiếp, có thể dùng WASD di chuyển, chuột chọn mục tiêu, click hoặc phím tắt để sử dụng kỹ năng.
+
+Không nên làm auto-battle ngay từ đầu nếu bạn muốn người chơi có cảm giác trực tiếp điều khiển nhân vật.
+6. HUD và giao diện 2D
+Đây là phần mình nghĩ cần được đặc tả rất rõ.
+
+Game của bạn có hai lớp giao diện khác nhau:
+- World Rendering: Thế giới 2.5D, nhân vật, NPC, quái vật, hiệu ứng.
+- Screen Space UI: Giao diện 2D luôn hiển thị trên màn hình, không phụ thuộc góc camera.
+18
+Các thuật ngữ UI quan trọng
+Thuật ngữ	Ý nghĩa
+HUD (Heads-Up Display)	Giao diện hiển thị trong lúc chơi
+Screen Space UI	UI nằm trên màn hình
+UI Overlay	Lớp giao diện phủ lên game
+Game Menu	Menu hệ thống
+Contextual UI	Giao diện theo ngữ cảnh
+Modal Window	Cửa sổ nổi
+Tab Navigation	Điều hướng bằng tab
+Inventory UI	Giao diện túi đồ
+Equipment Panel	Bảng trang bị
+Character Status Panel	Bảng chỉ số
+Skill Bar / Hotbar	Thanh kỹ năng
+Quest Tracker	Theo dõi nhiệm vụ
+Minimap	Bản đồ thu nhỏ
+Tooltip	Thông tin khi rê chuột
+Drag and Drop	Kéo thả
+UI State Management	Quản lý trạng thái UI
+Cấu trúc HUD đề xuất
+In-game HUD Layout
+Tên nhân vật · Phàm nhân
+Minimap
+GAME WORLD · 2.5D RENDERING
+
+Character / NPC / Enemies / Environment
+Nhiệm vụ
+
+Đến gặp trưởng làng
+I
+C
+K
+J
+M
+Sơ đồ khái niệm, không phải bản UI hoàn chỉnh. I: Inventory, C: Character, K: Skills, J: Journal, M: Map.
+Các cửa sổ chức năng
+Mình đề xuất menu chính trong game có các mục:
+Nhân vật – Character
+Character Status
+Túi đồ – Inventory
+Inventory System
+Trang bị – Equipment
+Equipment System
+Công pháp – Cultivation
+Technique System
+Kỹ năng – Skills
+Skill System
+Độ kiếp – Breakthrough
+Realm Progression
+Nhiệm vụ – Quest
+Quest Journal
+Một số khái niệm tu tiên nên dùng đúng trong code:
+Tên tiếng Việt	Tên trong game/code
+Cảnh giới	Cultivation Realm
+Đột phá	Realm Breakthrough
+Độ kiếp	Heavenly Tribulation
+Linh khí	Spiritual Qi
+Đan dược	Pills / Elixirs
+Công pháp	Cultivation Technique
+Tâm pháp	Mental Cultivation Method
+Võ kỹ	Martial Arts / Combat Technique
+Linh thạch	Spirit Stones
+Linh khí	Spiritual Energy / Qi
+Linh căn	Spiritual Root
+Đạo tâm	Dao Heart
+Tông môn	Sect
+Truyền thừa	Legacy
+Bí cảnh	Secret Realm
+Tu vi	Cultivation Level / Cultivation Progress
+Lưu ý: Breakthrough và Heavenly Tribulation là hai cơ chế khác nhau. Đột phá là bước tiến lên cảnh giới mới; độ kiếp là thử thách thiên kiếp có thể xảy ra khi đột phá theo thiết lập thế giới của bạn.
+7. Main Menu và Cinematic mở đầu
+15
+Tên chuyên ngành:
+- Main Menu System: Menu chính.
+- New Game Flow: Luồng bắt đầu game mới.
+- Save Slot Management: Quản lý ô lưu.
+- Save/Load System: Lưu và tải dữ liệu.
+- Settings Menu: Cài đặt.
+- 2D Narrative Cinematic: Phim kể chuyện 2D.
+- Timeline-based Animation: Animation theo timeline.
+- Scene Transition: Chuyển cảnh.
+- Dialogue Subtitles: Phụ đề hội thoại.
+- Skip Cinematic: Bỏ qua phim.
+- Fade In / Fade Out: Hiệu ứng chuyển sáng/tối.
+Luồng trải nghiệm nên như sau:
+#chatgpt-mermaid-_r_25a_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_25a_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_25a_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_25a_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_25a_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_25a_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_25a_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_25a_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_25a_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_25a_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_25a_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_25a_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_25a_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_25a_ p{margin:0;}#chatgpt-mermaid-_r_25a_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_25a_ .label text,#chatgpt-mermaid-_r_25a_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ .node rect,#chatgpt-mermaid-_r_25a_ .node circle,#chatgpt-mermaid-_r_25a_ .node ellipse,#chatgpt-mermaid-_r_25a_ .node polygon,#chatgpt-mermaid-_r_25a_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_25a_ .rough-node .label text,#chatgpt-mermaid-_r_25a_ .node .label text,#chatgpt-mermaid-_r_25a_ .image-shape .label,#chatgpt-mermaid-_r_25a_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_25a_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_25a_ .rough-node .label,#chatgpt-mermaid-_r_25a_ .node .label,#chatgpt-mermaid-_r_25a_ .image-shape .label,#chatgpt-mermaid-_r_25a_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_25a_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_25a_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_25a_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-_r_25a_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-_r_25a_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-_r_25a_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_25a_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-_r_25a_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_25a_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-_r_25a_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_25a_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_25a_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_25a_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_25a_ .icon-shape,#chatgpt-mermaid-_r_25a_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_25a_ .icon-shape p,#chatgpt-mermaid-_r_25a_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-_r_25a_ .icon-shape .label rect,#chatgpt-mermaid-_r_25a_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_25a_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_25a_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_25a_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_25a_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_25a_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_25a_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_25a_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_25a_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_25a_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_25a_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_25a_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_25a_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-_r_25a_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_25a_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_25a_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_25a_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_25a_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_25a_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_25a_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_25a_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_25a_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_25a_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_25a_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_25a_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-_r_25a_ .node rect,#chatgpt-mermaid-_r_25a_ .node circle,#chatgpt-mermaid-_r_25a_ .node ellipse,#chatgpt-mermaid-_r_25a_ .node polygon,#chatgpt-mermaid-_r_25a_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_25a_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_25a_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_25a_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_25a_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_25a_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Main MenuPlayer SelectionCreate Save SlotLoad Save DataSettings Menu2D Opening CinematicTransmigration EventCharacter CreationD6 Attribute GenerationConfirm CharacterSpawn Thanh Khê ThônTutorial and Main QuestHunting ZonesThanh Vân PhongChapter 1 FinaleNew GameContinueSettings
+8. Phạm vi chương đầu – Vertical Slice
+Đây là quyết định rất quan trọng.
+
+Bạn nói muốn game có cốt truyện sâu nhưng trước mắt chỉ làm phần đầu. Mình đề xuất dùng thuật ngữ:
+
+Narrative-driven Vertical Slice – Chapter 1: Mortal Beginning.
+
+Vertical Slice nghĩa là xây dựng một phần game nhỏ nhưng hoàn chỉnh, thể hiện được chất lượng và cách vận hành của game thực tế.
+
+Không nên xây dựng cả thế giới tu tiên ngay từ đầu.
+Chapter 1 – Phàm Nhân Khởi Đạo
+Đề xuất phạm vi phát triển
+Các tính năng phải có
+- [ ] Main Menu, New Game, Continue, Settings.
+- [ ] Cinematic mở đầu Chính phái vs Tà phái.
+- [ ] Sự kiện xuyên không và hệ thống xuất hiện.
+- [ ] Character Creation với D6 RNG.
+- [ ] 5–6 nhóm thuộc tính khởi tạo.
+- [ ] Thanh Khê thôn hoàn chỉnh.
+- [ ] Trưởng làng và NPC tương tác.
+- [ ] Một khu vực săn quái.
+- [ ] Một khu vực có Mini Boss.
+- [ ] Combat System thời gian thực.
+- [ ] Inventory, Equipment, Skills.
+- [ ] Cultivation và Realm Breakthrough.
+- [ ] Quest Chain có nội dung chính.
+- [ ] Thanh Vân Phong và sự kiện nhập môn.
+- [ ] Save/Load xuyên suốt chương.
+  Chưa cần triển khai
+- Multiplayer / Online Server.
+- PvP.
+- Guild System.
+- Auction House.
+- Đại thế giới Open World.
+- Hệ thống tông môn quy mô lớn.
+- Thiên kiếp cấp cao và cảnh giới hậu kỳ.
+9. Cấu trúc kiến trúc kỹ thuật dành cho Codex
+Mình khuyên sử dụng kiến trúc Module-based Game Architecture.
+
+Ví dụ nếu sử dụng Godot 4:
+VAN_DAO_TU_TIEN/
+│
+├── assets/
+│   ├── characters/
+│   ├── enemies/
+│   ├── npcs/
+│   ├── environments/
+│   ├── tilesets/
+│   ├── animations/
+│   ├── vfx/
+│   ├── audio/
+│   ├── cinematics/
+│   └── ui/
+│
+├── scenes/
+│   ├── main_menu/
+│   ├── character_creation/
+│   ├── world/
+│   │   ├── thanh_khe_village/
+│   │   ├── bamboo_forest/
+│   │   ├── wilderness/
+│   │   └── thanh_van_sect/
+│   ├── characters/
+│   ├── enemies/
+│   ├── npcs/
+│   └── ui/
+│
+├── systems/
+│   ├── character/
+│   ├── combat/
+│   ├── cultivation/
+│   ├── inventory/
+│   ├── equipment/
+│   ├── skills/
+│   ├── quests/
+│   ├── dialogue/
+│   ├── npc_ai/
+│   ├── world/
+│   ├── rng/
+│   ├── save_load/
+│   └── audio/
+│
+├── data/
+│   ├── characters/
+│   ├── attributes/
+│   ├── spiritual_roots/
+│   ├── cultivation_realms/
+│   ├── items/
+│   ├── skills/
+│   ├── quests/
+│   └── enemies/
+│
+└── docs/
+    ├── GDD.md
+    ├── STORY_BIBLE.md
+    ├── GAME_ARCHITECTURE.md
+    ├── ART_GUIDELINES.md
+    └── ASSET_SPECIFICATION.md
+Đây là cấu trúc tham khảo, không phải bắt buộc phải tạo tất cả thư mục ngay từ đầu.
+10. Prompt tổng dành cho Codex
+Mình đã chuyển ý tưởng thành một bản yêu cầu tương đối đầy đủ. Bạn có thể dùng làm prompt khởi tạo dự án.
+PROJECT: VẠN ĐẠO TU TIÊN
+Single-player Isometric 2.5D Xianxia Action RPG
+1. GAME CONCEPT
+Develop a single-player, narrative-driven Isometric 2.5D Action RPG based on Chinese Xianxia Cultivation and Isekai Transmigration themes.
+
+The player controls a modern-world protagonist who transmigrates into a cultivation world and receives a mysterious System.
+
+The initial playable content focuses exclusively on:
+
+Chapter 1: Mortal Beginning – Phàm Nhân Khởi Đạo.
+
+Gameplay should be inspired by traditional MMORPG systems while remaining a fully offline single-player experience.
+2. VISUAL AND RENDERING STYLE
+- Isometric / Three-quarter View.
+- 2.5D World Rendering.
+- Orthographic Camera.
+- 2D Sprite Characters.
+- Directional Sprite Animation.
+- Y-Sorting and Depth Sorting.
+- Layered Environment.
+- Occlusion and Foreground Rendering.
+- Parallax Background where appropriate.
+- Screen Space UI.
+- 2D UI Overlay.
+Maintain consistent art direction, sprite scale, character proportions and pixel density.
+
+The UI must remain independent of the world camera.
+3. GAME FLOW
+Implement the following game flow:
+
+Main Menu:
+- New Game
+- Continue
+- Load Game
+- Settings
+- Exit Game
+New Game:
+1. Create a new save slot.
+2. Play the 2D Opening Cinematic.
+3. Introduce the conflict between Righteous Sects and Demonic Sects.
+4. Show the protagonist's transmigration event.
+5. Introduce the mysterious System.
+6. Open Character Creation.
+7. Generate random attributes and cultivation talents.
+8. Confirm the character profile.
+9. Spawn the player in Thanh Khê Village.
+4. CHARACTER GENERATION SYSTEM
+Implement an independent RNG-based Character Generation System.
+
+Use D6 Dice Roll presentation and Weighted Randomization.
+
+Generate:
+- Spiritual Root.
+- Innate Talent.
+- Physique.
+- Comprehension.
+- Fortune.
+- Fate / Destiny.
+Requirements:
+- Configurable random probability tables.
+- Multiple rarity tiers.
+- Distinct visual effects for rare results.
+- Individual and full reroll options.
+- Persistent character generation results.
+- Save generated attributes into Character Profile.
+- No reroll after final confirmation unless explicitly designed as a gameplay feature.
+5. WORLD DESIGN
+Use Hub-based World Architecture with Connected Exploration Zones.
+
+Starting Hub:
+- Thanh Khê Village.
+Combat Zones:
+- Bamboo Forest.
+- Wilderness Hunting Area.
+Progression Hub:
+- Thanh Vân Peak / Sect Area.
+Implement:
+- Isometric Tilemap.
+- Tileset Management.
+- Ground, Object, Decoration and Foreground Layers.
+- Collision Map.
+- Navigation and Pathfinding.
+- World Transition.
+- NPC Navigation.
+- Enemy Spawn Points.
+6. NPC AND QUEST SYSTEM
+Implement three NPC categories:
+- Ambient NPC.
+- Interactive NPC.
+- Story NPC.
+NPC Behavior State Machine:
+- Idle.
+- Patrol.
+- Wander.
+- Interact.
+- Dialogue.
+Implement:
+- Dialogue Tree.
+- Dialogue Choices.
+- Quest Giver.
+- Main Quest Chain.
+- Side Quest.
+- Quest Objectives.
+- Quest Rewards.
+- Quest State Persistence.
+The village chief must be a major Story NPC.
+7. COMBAT SYSTEM
+Implement MMORPG-inspired Real-time Action Combat.
+
+Features:
+- 8-Directional Character Movement.
+- Basic Attack.
+- Skill Hotbar.
+- Target Selection.
+- Hitbox and Hurtbox.
+- Damage Calculation.
+- Health and Resource Management.
+- Cooldown.
+- Enemy AI.
+- Aggro System.
+- Mob Spawning.
+- Loot Drops.
+- Mini Boss Encounter.
+- Combat Feedback.
+- Damage Numbers.
+- Hit Effects.
+The player must have direct control over movement and combat.
+
+Do not implement multiplayer or online networking.
+8. CULTIVATION SYSTEM
+Implement a modular Cultivation Progression System.
+
+Core concepts:
+- Spiritual Qi.
+- Cultivation Progress.
+- Cultivation Techniques.
+- Spiritual Roots.
+- Cultivation Realms.
+- Realm Breakthrough.
+- Heavenly Tribulation.
+- Dao Heart.
+The initial chapter should introduce the cultivation system without implementing every high-level realm.
+
+Separate cultivation data from gameplay logic.
+9. INVENTORY AND EQUIPMENT
+Implement:
+- Inventory System.
+- Equipment System.
+- Item Rarity.
+- Item Categories.
+- Item Tooltips.
+- Equipment Slots.
+- Attribute Modifiers.
+- Item Drop Tables.
+- Item Persistence.
+10. 2D UI / HUD
+Build the complete UI using screen-space rendering.
+
+Main HUD:
+- Character Portrait.
+- HP Bar.
+- MP / Energy Bar.
+- Experience Bar.
+- Minimap.
+- Quest Tracker.
+- Skill Hotbar.
+- Interaction Prompts.
+Main Panels:
+- Character Status.
+- Inventory.
+- Equipment.
+- Cultivation Techniques.
+- Skills.
+- Cultivation / Breakthrough.
+- Quest Journal.
+- World Map.
+- System Settings.
+Use independent UI components and centralized UI state management.
+11. SAVE AND LOAD
+Implement a persistent single-player save system.
+
+Persist:
+- Character Profile.
+- Generated Attributes.
+- Inventory.
+- Equipment.
+- Cultivation Progress.
+- Quest Progress.
+- NPC Interaction States.
+- World State.
+- Player Position.
+- Settings.
+Support multiple save slots and save versioning.
+12. NARRATIVE DIRECTION
+The narrative must be inspired by traditional Chinese Xianxia cultivation fiction.
+
+Themes:
+- Transmigration.
+- Mysterious System.
+- Mortal Life.
+- Spiritual Roots.
+- Sect Hierarchy.
+- Cultivation Resources.
+- Righteous and Demonic Factions.
+- Personal Destiny.
+Prioritize coherent storytelling, character motivations, world-building and meaningful NPC interactions.
+
+Do not rush the protagonist into becoming an immortal.
+13. TECHNICAL REQUIREMENTS
+- Modular Game Architecture.
+- Data-Driven Design.
+- Reusable Gameplay Components.
+- State Machine-based Character and Enemy Logic.
+- Separate Rendering and Gameplay Logic.
+- Centralized Save/Load Management.
+- Configurable Game Data.
+- Asset Management Pipeline.
+- Performance Profiling.
+- Consistent Naming Conventions.
+14. DEVELOPMENT RULES
+IMPORTANT:
+
+Do not attempt to implement the entire game in one pass.
+
+First:
+1. Analyze the project requirements.
+2. Create a Game Design Document (GDD).
+3. Create a Story Bible.
+4. Define the Technical Architecture.
+5. Define Asset Specifications.
+6. Propose a milestone-based development roadmap.
+Do not start implementation until the architecture and initial design documents have been reviewed and approved.
+
+Develop Chapter 1 as a playable Vertical Slice.
+
+Never invent missing art assets and present them as final assets. Clearly identify placeholder assets.
+
+Do not introduce unrequested gameplay mechanics or alter the established narrative without approval.
+11. Theo mình, có 3 quyết định bạn nên chốt trước khi Codex bắt đầu
+Đây là ba thứ ảnh hưởng rất lớn đến chất lượng game và chi phí phát triển.
+1. Phong cách đồ họa
+Pixel Art – phong cách RPG cổ điển, dễ kiểm soát sprite sheet.
+HD 2D – nhân vật và môi trường vẽ chi tiết, không giới hạn pixel.
+Stylized Hand-painted – phong cách tranh tiên hiệp Trung Quốc.
+2. Góc camera
+Isometric – góc nhìn chéo 45 độ.
+Three-quarter – góc nhìn chéo 3/4 linh hoạt.
+Top-down – nhìn từ trên xuống.
+3. Game Engine
+Godot 4 – đề xuất cho dự án 2.5D sprite-based.
+Unity – phù hợp nếu muốn mở rộng hệ sinh thái 2D/3D.
+4. Phương pháp animation
+Frame-by-Frame Sprite Sheet – từng frame hình ảnh.
+2D Skeletal Animation – xương, khớp và mesh.
+Hybrid Animation – kết hợp sprite và skeletal.
+Chốt định hướng dự án
+Một lời khuyên cuối: Đừng để Codex tự tạo tất cả hình ảnh nhân vật, quái vật, bản đồ và animation bằng những hình placeholder. Game của bạn phụ thuộc rất lớn vào chất lượng asset.
+
+Mình muốn chúng ta xây dựng game theo hướng: Codex chịu trách nhiệm Game Architecture, Gameplay Programming, UI và Asset Integration; còn hình ảnh được quản lý bằng Asset Specification thống nhất.
+
+Như vậy sau này bạn có thể thay toàn bộ nhân vật, quái vật, map và hiệu ứng mà không phải viết lại hệ thống gameplay.
+Chốt định hướng Vạn Đạo Tu Tiên: Art Style = hd; Camera = iso; Engine = godot; Animation = hybrid. Hãy phân tích lựa chọn, xác định Asset Pipeline, tiêu chuẩn sprite sheet và lập GDD/Technical Design Document hoàn chỉnh trước khi code.
+Mình chốt định hướng kỹ thuật cho Vạn Đạo Tu Tiên theo bốn lựa chọn của bạn:
+VẠN ĐẠO TU TIÊN
+Design Direction Locked
+19
+ART STYLE
+
+HD Hand-painted
+CAMERA
+
+Isometric
+ENGINE
+
+Godot 4
+ANIMATION
+
+Hybrid 2D Animation
+Có một điểm mình muốn làm rõ về cách triển khai: game sẽ sử dụng 2D Isometric Rendering với chiều sâu giả lập 2.5D, không cần dựng toàn bộ thế giới bằng mô hình 3D.
+
+Đây là lựa chọn hợp lý cho một game RPG có bản đồ góc nhìn chéo, nhân vật vẽ HD, animation đẹp, UI 2D và lối đánh giống MMORPG.
+
+Mình sẽ xây dựng tài liệu theo hai lớp:
+1. GDD – Game Design Document: Game có gì, người chơi trải nghiệm gì, thế giới và cốt truyện hoạt động ra sao.
+2. TDD – Technical Design Document: Godot tổ chức scene, node, resource, animation, hệ thống dữ liệu và cách Codex triển khai.
+Mục tiêu là tạo tài liệu đủ rõ để Codex không tự suy diễn những tính năng quan trọng.
+PHẦN I – GAME DESIGN DOCUMENT (GDD)
+1. Tổng quan dự án
+Thuộc tính	Định nghĩa
+Tên dự án	Vạn Đạo Tu Tiên
+Tên tiếng Anh	Path of Ten Thousand Dao
+Thể loại	Xianxia Action RPG
+Subgenre	Isekai / Cultivation / Narrative RPG
+Chế độ	Single-player Offline
+Engine	Godot 4
+Rendering	2D Isometric
+Art Direction	HD Hand-painted
+Animation	Hybrid 2D Animation
+Combat	Real-time Action Combat
+World Structure	Hub-based / Connected Zones
+Story Structure	Chapter-based Narrative
+Initial Scope	Chapter 1 – Phàm Nhân
+1.1. Tầm nhìn sản phẩm
+Vạn Đạo Tu Tiên là game nhập vai hành động lấy bối cảnh đại lục tu tiên Trung Hoa giả tưởng.
+
+Người chơi nhập vai một người hiện đại xuyên không đến một thế giới tu tiên, được một hệ thống thần bí lựa chọn và phải bắt đầu cuộc sống mới từ thân phận phàm nhân.
+
+Người chơi không phải một vị tiên nhân có sẵn sức mạnh.
+
+Họ phải:
+- Khám phá thế giới.
+- Tìm hiểu quy tắc tu tiên.
+- Khai phá linh căn và thiên phú.
+- Thu thập tài nguyên.
+- Chiến đấu với yêu thú.
+- Tiếp xúc với các thế lực tu tiên.
+- Tìm con đường gia nhập tông môn.
+- Từng bước thay đổi vận mệnh.
+Triết lý gameplay: Người chơi bắt đầu từ con số không. Sự tiến bộ phải được cảm nhận thông qua hành động, khám phá và lựa chọn.
+1.2. Trải nghiệm cốt lõi
+Core Gameplay Loop
+#chatgpt-mermaid-_r_2av_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2av_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2av_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2av_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_2av_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2av_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2av_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2av_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2av_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2av_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2av_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2av_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2av_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2av_ p{margin:0;}#chatgpt-mermaid-_r_2av_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2av_ .label text,#chatgpt-mermaid-_r_2av_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ .node rect,#chatgpt-mermaid-_r_2av_ .node circle,#chatgpt-mermaid-_r_2av_ .node ellipse,#chatgpt-mermaid-_r_2av_ .node polygon,#chatgpt-mermaid-_r_2av_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_2av_ .rough-node .label text,#chatgpt-mermaid-_r_2av_ .node .label text,#chatgpt-mermaid-_r_2av_ .image-shape .label,#chatgpt-mermaid-_r_2av_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2av_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2av_ .rough-node .label,#chatgpt-mermaid-_r_2av_ .node .label,#chatgpt-mermaid-_r_2av_ .image-shape .label,#chatgpt-mermaid-_r_2av_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2av_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2av_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2av_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2av_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-_r_2av_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-_r_2av_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_2av_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2av_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2av_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-_r_2av_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2av_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2av_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2av_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2av_ .icon-shape,#chatgpt-mermaid-_r_2av_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_2av_ .icon-shape p,#chatgpt-mermaid-_r_2av_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-_r_2av_ .icon-shape .label rect,#chatgpt-mermaid-_r_2av_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2av_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2av_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2av_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_2av_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2av_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2av_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2av_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2av_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2av_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2av_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2av_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2av_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-_r_2av_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2av_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2av_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2av_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2av_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2av_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2av_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2av_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_2av_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_2av_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2av_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2av_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-_r_2av_ .node rect,#chatgpt-mermaid-_r_2av_ .node circle,#chatgpt-mermaid-_r_2av_ .node ellipse,#chatgpt-mermaid-_r_2av_ .node polygon,#chatgpt-mermaid-_r_2av_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2av_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2av_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2av_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2av_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2av_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Explore WorldAccept QuestsHunt MonstersCollect ResourcesUpgrade CharacterImprove CultivationUnlock New Areas
+Người chơi luôn có mục tiêu ngắn hạn và dài hạn:
+- Ngắn hạn: hoàn thành nhiệm vụ, săn yêu thú, kiếm vật phẩm.
+- Trung hạn: tăng tu vi, học công pháp, nâng cấp trang bị.
+- Dài hạn: gia nhập tông môn, tìm hiểu thân phận của hệ thống, khám phá bí mật đại lục.
+2. Cốt truyện – Story Bible
+Đây là phần cần được Codex giữ nguyên tính nhất quán. Không được tự ý thay đổi các sự kiện quan trọng.
+2.1. Bối cảnh thế giới
+Tên thế giới tạm thời: Thiên Huyền Đại Lục.
+
+Thế giới tồn tại nhiều thế lực:
+Thế lực	Vai trò
+Chính phái	Các tông môn tu luyện theo đạo thống chính thống
+Tà phái	Các thế lực tu luyện tà pháp, có mục tiêu và động cơ riêng
+Tán tu	Người tu luyện không thuộc tông môn
+Phàm nhân	Người chưa bước chân vào con đường tu tiên
+Yêu thú	Sinh vật có linh trí hoặc bản năng tu luyện
+Cổ tộc	Các thế lực có truyền thừa lâu đời
+Không xây dựng Chính phái luôn tốt và Tà phái luôn xấu một cách đơn giản. Đây là nền tảng để sau này có thể phát triển cốt truyện có chiều sâu.
+2.2. Nhân vật chính
+Protagonist – Người xuyên không
+- Xuất thân: Thế giới hiện đại.
+- Thân phận mới: Phàm nhân tại Thiên Huyền Đại Lục.
+- Đặc điểm: Có tư duy hiện đại, chưa hiểu quy tắc tu tiên.
+- Đặc quyền: Sở hữu một hệ thống thần bí.
+- Mục tiêu ban đầu: Sinh tồn và tìm hiểu thế giới.
+Tên nhân vật do người chơi đặt.
+
+Không cố định giới tính hoặc ngoại hình nếu sau này bạn muốn bổ sung Character Customization.
+2.3. Hệ thống thần bí
+Tên tạm thời: Vạn Đạo Hệ Thống.
+
+Đây không chỉ là giao diện thông báo nhiệm vụ. Nó là một thực thể gắn với nhân vật chính.
+
+Các chức năng ban đầu:
+- Character Analysis.
+- Attribute Inspection.
+- Spiritual Root Detection.
+- Quest Guidance.
+- Cultivation Assistance.
+- System Notifications.
+Trong chương đầu, hệ thống chỉ được phép cung cấp hướng dẫn cơ bản. Không ban phát sức mạnh vô hạn và không giải quyết mọi khó khăn thay người chơi.
+2.4. Chapter 1 – Phàm Nhân Khởi Đạo
+Act 1 – Chính Tà Chi Chiến
+
+Cutscene giới thiệu cuộc xung đột giữa các thế lực tu tiên. Một biến cố dẫn đến sự xuất hiện của nhân vật chính.
+Act 2 – Dị Giới Giáng Lâm
+
+Nhân vật xuyên không, hệ thống kích hoạt. Người chơi nhận thức được thế giới mới.
+Act 3 – Thiên Phú Khởi Nguyên
+
+Người chơi tung xúc xắc D6 để sinh thành các thuộc tính và linh căn. Sau đó xuất hiện tại Thanh Khê thôn.
+Act 4 – Thanh Khê Thôn
+
+Gặp trưởng làng, tìm hiểu tình hình, nhận nhiệm vụ đầu tiên và khám phá cuộc sống phàm nhân.
+Act 5 – Sơn Lâm Thí Luyện
+
+Khám phá rừng trúc, chiến đấu với yêu thú, thu thập nguyên liệu, gặp Mini Boss và phát hiện dấu vết tu tiên.
+Act 6 – Thanh Vân Nhập Môn
+
+Nhân vật tiếp xúc với Thanh Vân Phong, tham gia kiểm tra linh căn và mở ra cơ hội nhập môn.
+Điểm kết chương: Nhân vật đứng trước cánh cửa gia nhập Thanh Vân Phong. Cốt truyện chưa giải quyết toàn bộ bí mật về hệ thống và cuộc chiến Chính – Tà.
+
+Đây là một Cliffhanger để dẫn vào Chapter 2.
+2.5. Quest Design
+Các loại nhiệm vụ:
+Loại	Mục đích
+Main Quest	Dẫn dắt cốt truyện
+Side Quest	Mở rộng câu chuyện NPC
+Tutorial Quest	Hướng dẫn gameplay
+Hunting Quest	Săn yêu thú
+Gathering Quest	Thu thập tài nguyên
+Exploration Quest	Khám phá địa điểm
+Ví dụ tuyến nhiệm vụ:
+1. Tỉnh lại tại Thanh Khê thôn.
+2. Nói chuyện với trưởng làng.
+3. Tìm hiểu tình hình trong thôn.
+4. Nhận nhiệm vụ thu thập dược liệu.
+5. Đi đến rừng trúc.
+6. Đánh bại yêu thú.
+7. Trở về giao nhiệm vụ.
+8. Phát hiện manh mối về người tu tiên.
+9. Gặp người của Thanh Vân Phong.
+10. Tham gia kiểm tra linh căn.
+Mỗi nhiệm vụ phải có điều kiện bắt đầu, mục tiêu, trạng thái, phần thưởng và điều kiện hoàn thành.
+3. Character Progression – Hệ thống tu tiên
+Đây là trục phát triển dài hạn của game.
+3.1. Character Attributes
+Phân thành ba nhóm:
+
+Primary Attributes
+- Strength – Sức mạnh.
+- Constitution – Thể chất.
+- Agility – Thân pháp.
+- Intelligence – Trí tuệ.
+- Spirit – Tinh thần.
+Cultivation Attributes
+- Spiritual Root – Linh căn.
+- Comprehension – Ngộ tính.
+- Dao Heart – Đạo tâm.
+- Fortune – Khí vận.
+Derived Attributes
+- Max HP.
+- Max MP / Qi.
+- Physical Attack.
+- Magic Attack.
+- Physical Defense.
+- Magic Resistance.
+- Critical Rate.
+- Movement Speed.
+Không nên để người chơi có 20 chỉ số ngay từ đầu. Chương đầu chỉ hiển thị những chỉ số cần thiết.
+3.2. Spiritual Root System
+Ngũ hành cơ bản:
+Linh căn	Ngũ hành
+Kim	Metal
+Mộc	Wood
+Thủy	Water
+Hỏa	Fire
+Thổ	Earth
+Các loại linh căn:
+- Single Spiritual Root.
+- Dual Spiritual Root.
+- Triple Spiritual Root.
+- Four Elemental Roots.
+- Five Elemental Roots.
+- Mutated Spiritual Root.
+Các cấp độ hiếm có thể gồm:
+- Common.
+- Uncommon.
+- Rare.
+- Epic.
+- Legendary.
+- Mythical.
+Đây là phân cấp thiết kế game đề xuất, không phải hệ thống bắt buộc của mọi truyện tu tiên.
+3.3. Cultivation Realm
+Chương đầu nên sử dụng một phần nhỏ hệ thống cảnh giới:
+Cảnh giới	Ghi chú
+Mortal	Phàm nhân
+Qi Condensation	Luyện Khí
+Foundation Establishment	Trúc Cơ
+Golden Core	Kim Đan
+Nascent Soul	Nguyên Anh
+Chỉ cần thiết kế dữ liệu có khả năng mở rộng, không cần triển khai toàn bộ nội dung và hiệu ứng cảnh giới ngay lập tức.
+
+Đối với chương đầu, người chơi chủ yếu ở giai đoạn phàm nhân và bắt đầu tiếp xúc Luyện Khí.
+3.4. Cultivation Loop
+#chatgpt-mermaid-_r_2c3_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2c3_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2c3_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2c3_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_2c3_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2c3_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2c3_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2c3_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2c3_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2c3_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2c3_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2c3_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2c3_ p{margin:0;}#chatgpt-mermaid-_r_2c3_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2c3_ .label text,#chatgpt-mermaid-_r_2c3_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ .node rect,#chatgpt-mermaid-_r_2c3_ .node circle,#chatgpt-mermaid-_r_2c3_ .node ellipse,#chatgpt-mermaid-_r_2c3_ .node polygon,#chatgpt-mermaid-_r_2c3_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ .rough-node .label text,#chatgpt-mermaid-_r_2c3_ .node .label text,#chatgpt-mermaid-_r_2c3_ .image-shape .label,#chatgpt-mermaid-_r_2c3_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2c3_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ .rough-node .label,#chatgpt-mermaid-_r_2c3_ .node .label,#chatgpt-mermaid-_r_2c3_ .image-shape .label,#chatgpt-mermaid-_r_2c3_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2c3_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2c3_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2c3_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2c3_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-_r_2c3_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_2c3_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2c3_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2c3_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-_r_2c3_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2c3_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2c3_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2c3_ .icon-shape,#chatgpt-mermaid-_r_2c3_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_2c3_ .icon-shape p,#chatgpt-mermaid-_r_2c3_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-_r_2c3_ .icon-shape .label rect,#chatgpt-mermaid-_r_2c3_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2c3_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2c3_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2c3_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2c3_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2c3_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2c3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2c3_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2c3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2c3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2c3_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2c3_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2c3_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_2c3_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_2c3_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2c3_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2c3_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ .node rect,#chatgpt-mermaid-_r_2c3_ .node circle,#chatgpt-mermaid-_r_2c3_ .node ellipse,#chatgpt-mermaid-_r_2c3_ .node polygon,#chatgpt-mermaid-_r_2c3_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2c3_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2c3_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2c3_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2c3_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2c3_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Collect Spiritual ResourcesObtain Spiritual QiPractice Cultivation TechniqueAccumulate CultivationProgressBreakthrough RequirementMet?Realm BreakthroughUpdate Character StatsUnlock New AbilitiesNoYes
+Lưu ý: Heavenly Tribulation nên là một hệ thống riêng, chỉ kích hoạt khi cảnh giới hoặc sự kiện yêu cầu.
+PHẦN II – ASSET PIPELINE & ART DIRECTION
+Đây là phần quan trọng nhất với lựa chọn HD Hand-painted + Isometric + Hybrid Animation.
+
+Nếu không có tiêu chuẩn asset ngay từ đầu, mỗi nhân vật, map và animation có thể được tạo theo một tỷ lệ khác nhau. Khi đưa vào Godot sẽ rất khó ghép nối.
+4. Art Direction – Tiêu chuẩn hình ảnh
+4.1. Phong cách hình ảnh
+Định hướng:
+
+High-Definition Hand-painted Chinese Fantasy Art.
+16
+Quy chuẩn:
+- Không sử dụng Pixel Art.
+- Không sử dụng hình ảnh 3D render làm phong cách chính.
+- Không sử dụng hình ảnh anime chibi.
+- Không sử dụng asset có tỷ lệ nhân vật không đồng nhất.
+- Không sử dụng nhiều phong cách vẽ khác nhau trong cùng một khu vực.
+- Ưu tiên Painterly Textures, Layered Shading và Detailed Environment.
+- Màu sắc theo hướng cổ phong, tiên hiệp, có chiều sâu ánh sáng.
+4.2. Phân biệt asset theo nhóm
+Nhóm	Phương pháp
+Player Character	Hybrid Sprite + Skeletal
+NPC	Skeletal Animation
+Regular Enemies	Sprite Animation hoặc Skeletal
+Boss	Hybrid Animation
+Environment	Static HD Sprite
+Trees / Buildings	Layered Sprites
+Skills / VFX	Frame Animation + Particle
+UI	2D Texture / Vector / Control Nodes
+Cinematic	2D Illustration + Timeline Animation
+4.3. Tiêu chuẩn kích thước hình ảnh
+Không nên áp dụng một kích thước duy nhất cho tất cả asset.
+
+Mình đề xuất tiêu chuẩn ban đầu:
+Asset	Kích thước tham khảo
+Character Canvas	256 × 384 px
+NPC Canvas	256 × 384 px
+Small Enemy	256 × 256 px
+Elite Enemy	384 × 384 px
+Boss	512 × 512 px trở lên
+Environment Prop	128–512 px
+Building	512–1024 px
+Large Background	1920 × 1080 px
+UI Icon	64 × 64 px
+Skill Icon	96 × 96 px
+Inventory Icon	96 × 96 px
+Đây là kích thước khởi điểm, không phải giới hạn bắt buộc. Canvas nhân vật phải được chuẩn hóa theo chiều cao hiển thị và điểm neo, thay vì ép mọi nhân vật vào cùng một khung nếu hình dáng khác nhau.
+4.4. Sprite Sheet Specification
+11
+Với lựa chọn Hybrid, mình không khuyên dùng một Sprite Sheet khổng lồ cho mọi hoạt ảnh.
+
+Hãy chia thành hai pipeline.
+
+Pipeline A – Skeletal Animation
+
+Dành cho:
+- Idle.
+- Walk.
+- Run.
+- Basic Movement.
+- Simple Interaction.
+- NPC Daily Activities.
+Sử dụng:
+- Skeleton2D.
+- Bone2D.
+- Polygon2D hoặc Sprite2D.
+- AnimationPlayer.
+- AnimationTree khi cần blend trạng thái.
+Pipeline B – Frame-by-Frame Animation
+
+Dành cho:
+- Heavy Attack.
+- Sword Slash.
+- Spell Casting.
+- Hit Reaction.
+- Death.
+- Dodge.
+- Special Skill.
+- Boss Signature Attack.
+Sử dụng:
+- SpriteFrames.
+- AnimatedSprite2D.
+- Sprite2D Atlas.
+- AnimationPlayer.
+- Animation Events.
+Chuẩn animation
+Animation	FPS đề xuất	Frame tham khảo
+Idle	8–12	8–12
+Walk	10–12	8–12
+Run	12–16	8–12
+Basic Attack	18–24	8–16
+Heavy Attack	18–24	12–20
+Hit Reaction	15–20	5–8
+Death	12–18	10–18
+Skill Cast	15–24	8–16
+Các con số này là mục tiêu sản xuất, không phải thông số bắt buộc cho tất cả animation.
+Chuẩn hướng nhân vật
+Nếu sử dụng 8 hướng:
+Direction ID	Hướng
+N	Bắc
+NE	Đông Bắc
+E	Đông
+SE	Đông Nam
+S	Nam
+SW	Tây Nam
+W	Tây
+NW	Tây Bắc
+Không được tự ý lật sprite trái/phải khi thiết kế trang phục, vũ khí hoặc chi tiết bất đối xứng. Nếu cần mirror, phải được xác nhận trong Asset Specification.
+4.5. Asset Naming Convention
+Đề xuất quy tắc:
+CHR_PLAYER_IDLE_S.png
+CHR_PLAYER_WALK_SE.png
+CHR_PLAYER_ATTACK_E.png
+
+NPC_VILLAGE_CHIEF_IDLE.png
+NPC_VILLAGER_01_WALK.png
+
+ENM_WOLF_IDLE.png
+ENM_WOLF_ATTACK.png
+ENM_WOLF_DEATH.png
+
+ENV_VILLAGE_HOUSE_01.png
+ENV_BAMBOO_TREE_01.png
+
+VFX_SWORD_SLASH_01.png
+VFX_SPIRITUAL_QI_01.png
+
+UI_ICON_INVENTORY.png
+UI_ICON_CULTIVATION.png
+UI_ICON_EQUIPMENT.png
+Mỗi asset cần metadata:
+- Asset ID.
+- File Path.
+- Category.
+- Canvas Size.
+- Pivot.
+- Direction.
+- Animation Name.
+- Frame Count.
+- FPS.
+- Import Settings.
+- Version.
+5. Isometric World Design
+16
+Mình đề xuất:
+- Projection: Isometric Diamond.
+- World: 2D Node-based.
+- Rendering: CanvasItem.
+- Sorting: Y-Sorting.
+- Collision: 2D Physics.
+- Navigation: NavigationRegion2D.
+- Camera: Camera2D.
+- Map Composition: Modular Environment.
+Tile và grid
+Thông số khởi đầu:
+Thuộc tính	Giá trị
+Base Tile Width	128 px
+Base Tile Height	64 px
+Projection	2:1 Isometric
+Grid	Diamond Grid
+Sorting	Y-Sorting
+Collision	Polygon / Shape
+Không nên ép mọi asset vào đúng một tile. Nhà, cây, đá và các công trình lớn có thể chiếm nhiều tile.
+Layer Architecture
+WORLD
+│
+├── GroundLayer
+├── GroundDecorationLayer
+├── YSortedObjects
+│   ├── Characters
+│   ├── NPCs
+│   ├── Enemies
+│   └── WorldProps
+│
+├── ForegroundLayer
+├── LightingLayer
+├── EffectsLayer
+└── NavigationLayer
+Lưu ý: Foreground và những vật thể cần che khuất nhân vật phải có cơ chế sorting/occlusion riêng, không đơn thuần đặt tất cả vào một layer cố định.
+6. Asset Production Pipeline
+Đây là quy trình mình đề xuất cho toàn bộ dự án.
+Asset Production Workflow
+#chatgpt-mermaid-_r_2do_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2do_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2do_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2do_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_2do_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2do_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2do_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2do_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2do_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2do_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2do_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2do_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2do_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2do_ p{margin:0;}#chatgpt-mermaid-_r_2do_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_2do_ .label text,#chatgpt-mermaid-_r_2do_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ .node rect,#chatgpt-mermaid-_r_2do_ .node circle,#chatgpt-mermaid-_r_2do_ .node ellipse,#chatgpt-mermaid-_r_2do_ .node polygon,#chatgpt-mermaid-_r_2do_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_2do_ .rough-node .label text,#chatgpt-mermaid-_r_2do_ .node .label text,#chatgpt-mermaid-_r_2do_ .image-shape .label,#chatgpt-mermaid-_r_2do_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_2do_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_2do_ .rough-node .label,#chatgpt-mermaid-_r_2do_ .node .label,#chatgpt-mermaid-_r_2do_ .image-shape .label,#chatgpt-mermaid-_r_2do_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_2do_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_2do_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2do_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2do_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-_r_2do_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-_r_2do_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_2do_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2do_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2do_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-_r_2do_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2do_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_2do_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2do_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_2do_ .icon-shape,#chatgpt-mermaid-_r_2do_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_2do_ .icon-shape p,#chatgpt-mermaid-_r_2do_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-_r_2do_ .icon-shape .label rect,#chatgpt-mermaid-_r_2do_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2do_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_2do_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_2do_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_2do_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2do_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2do_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2do_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2do_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2do_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2do_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2do_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2do_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-_r_2do_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2do_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2do_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2do_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2do_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2do_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2do_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2do_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_2do_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_2do_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_2do_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_2do_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-_r_2do_ .node rect,#chatgpt-mermaid-_r_2do_ .node circle,#chatgpt-mermaid-_r_2do_ .node ellipse,#chatgpt-mermaid-_r_2do_ .node polygon,#chatgpt-mermaid-_r_2do_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_2do_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_2do_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_2do_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_2do_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2do_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Art DirectionAsset SpecificationConcept DesignAsset ProductionAnimation / RiggingExport PNG / MetadataGodot Import PipelineIn-engine ValidationApproved?Asset LibraryGame IntegrationNoYes
+Giai đoạn 1 – Concept Design
+Thiết kế:
+- Nhân vật chính.
+- Trưởng làng.
+- NPC dân làng.
+- Quái vật.
+- Bản đồ Thanh Khê thôn.
+- Rừng Trúc.
+- Thanh Vân Phong.
+Giai đoạn 2 – Asset Production
+Tạo asset theo từng nhóm.
+
+Không tạo toàn bộ game art một lúc. Hoàn thiện một nhóm, kiểm tra trong engine, sau đó mới tiếp tục.
+Giai đoạn 3 – Rigging & Animation
+- Tách layer nhân vật.
+- Tạo skeleton.
+- Xác định pivot.
+- Tạo animation.
+- Kiểm tra chuyển động 8 hướng.
+- Kiểm tra sự đồng bộ giữa animation và collision.
+Giai đoạn 4 – Godot Integration
+- Import Texture.
+- Import Sprite Atlas.
+- Thiết lập Animation.
+- Thiết lập Collision.
+- Thiết lập Sorting.
+- Kiểm tra FPS.
+- Kiểm tra độ sắc nét và scale.
+Giai đoạn 5 – Asset Validation
+Mỗi asset phải vượt qua các tiêu chí:
+- Không mất alpha channel.
+- Không lệch pivot.
+- Không sai tỷ lệ nhân vật.
+- Không bị méo khi scale.
+- Không lỗi frame.
+- Không lệch hướng animation.
+- Không có viền trắng/đen bất thường.
+- Không bị lọt qua collision.
+PHẦN III – TECHNICAL DESIGN DOCUMENT (TDD)
+7. Công nghệ và kiến trúc nền tảng
+Godot Engine 4
+
+Primary Game Engine
+Công nghệ	Vai trò
+GDScript	Gameplay Programming
+Godot 2D Renderer	Rendering
+Scene / Node	Game Object Architecture
+Resource	Data Definition
+AnimationPlayer	Animation Control
+Skeleton2D	Skeletal Animation
+TileMapLayer	Isometric Map
+CharacterBody2D	Character Movement
+Area2D	Detection / Trigger
+NavigationRegion2D	NPC Pathfinding
+ConfigFile / JSON	Persistent Data
+AudioStreamPlayer	Audio System
+Mình đề xuất dùng GDScript trước, chưa cần C# hoặc plugin ngoài. Lý do là phần lớn gameplay của chương đầu có thể thực hiện tốt bằng Godot native.
+7.1. Architecture Pattern
+Sử dụng:
+
+Modular Scene-based Architecture + Data-driven Design + Event-driven Communication.
+
+Ba nguyên tắc:
+1. Scene chịu trách nhiệm cấu trúc đối tượng.
+2. Resource chịu trách nhiệm dữ liệu.
+3. System chịu trách nhiệm logic nghiệp vụ.
+Ví dụ:
+- Player.tscn: cấu trúc nhân vật.
+- player_data.tres: dữ liệu nhân vật.
+- PlayerController.gd: điều khiển.
+- CombatSystem.gd: xử lý chiến đấu.
+- CultivationSystem.gd: xử lý tu luyện.
+Không gom tất cả chức năng vào một file GameManager.gd.
+7.2. Project Structure
+van_dao_tu_tien/
+│
+├── project.godot
+│
+├── assets/
+│   ├── characters/
+│   │   ├── player/
+│   │   ├── npcs/
+│   │   └── enemies/
+│   ├── environments/
+│   ├── tilesets/
+│   ├── animations/
+│   ├── cinematics/
+│   ├── ui/
+│   ├── audio/
+│   └── vfx/
+│
+├── scenes/
+│   ├── core/
+│   ├── main_menu/
+│   ├── character_creation/
+│   ├── cinematics/
+│   ├── world/
+│   │   ├── thanh_khe_village/
+│   │   ├── bamboo_forest/
+│   │   ├── wilderness/
+│   │   └── thanh_van_sect/
+│   ├── characters/
+│   ├── enemies/
+│   ├── npcs/
+│   └── ui/
+│
+├── scripts/
+│   ├── core/
+│   ├── player/
+│   ├── combat/
+│   ├── cultivation/
+│   ├── inventory/
+│   ├── equipment/
+│   ├── skills/
+│   ├── quests/
+│   ├── dialogue/
+│   ├── npc_ai/
+│   ├── world/
+│   ├── save_load/
+│   └── ui/
+│
+├── resources/
+│   ├── characters/
+│   ├── attributes/
+│   ├── spiritual_roots/
+│   ├── cultivation/
+│   ├── items/
+│   ├── skills/
+│   ├── enemies/
+│   ├── quests/
+│   └── dialogue/
+│
+├── data/
+│   ├── localization/
+│   └── balance/
+│
+├── docs/
+│   ├── GDD.md
+│   ├── STORY_BIBLE.md
+│   ├── TDD.md
+│   ├── ART_GUIDELINES.md
+│   ├── ASSET_SPECIFICATION.md
+│   ├── QUEST_DESIGN.md
+│   └── DEVELOPMENT_ROADMAP.md
+│
+└── tests/
+    ├── unit/
+    └── integration/
+Đây là cấu trúc đích. Trong quá trình phát triển có thể bổ sung thư mục, nhưng không tùy tiện tạo thêm các hệ thống trùng chức năng.
+8. Core Game Architecture
+8.1. Scene Architecture
+
+GameRoot
+│
+├── WorldManager
+│   └── ActiveWorld
+│
+├── PlayerManager
+│   └── Player
+│
+├── NPCManager
+│
+├── EnemyManager
+│
+├── QuestManager
+│
+├── CombatManager
+│
+├── CultivationManager
+│
+├── InventoryManager
+│
+├── SaveManager
+│
+├── AudioManager
+│
+└── UIManager
+    ├── HUD
+    ├── InventoryPanel
+    ├── CharacterPanel
+    ├── EquipmentPanel
+    ├── CultivationPanel
+    ├── SkillPanel
+    ├── QuestPanel
+    └── SystemMenu
+
+Các Manager chịu trách nhiệm phối hợp hệ thống, không phải nơi chứa toàn bộ logic.
+8.2. Autoload / Singleton
+Chỉ sử dụng Autoload cho những thành phần có vòng đời thực sự toàn game:
+Autoload	Chức năng
+GameState	Trạng thái toàn game
+SceneRouter	Điều hướng scene
+SaveManager	Lưu và tải
+AudioManager	Âm thanh
+EventBus	Sự kiện toàn game
+ContentDatabase	Truy xuất dữ liệu game
+Không biến mọi hệ thống thành Singleton.
+8.3. Event-driven Communication
+Ví dụ các sự kiện:
+player_health_changed
+player_died
+enemy_died
+item_collected
+quest_started
+quest_updated
+quest_completed
+cultivation_changed
+realm_breakthrough
+inventory_changed
+scene_transition_requested
+dialogue_started
+dialogue_finished
+Các module giao tiếp bằng tín hiệu (Godot Signals) khi phù hợp, tránh phụ thuộc trực tiếp lẫn nhau.
+9. Character Controller & Animation Architecture
+9.1. Player Scene
+Player (CharacterBody2D)
+│
+├── VisualRoot (Node2D)
+│   ├── Shadow (Sprite2D)
+│   ├── CharacterRig (Node2D)
+│   │   ├── Skeleton2D
+│   │   └── SpriteLayers
+│   └── AnimationPlayer
+│
+├── DirectionController
+│
+├── CollisionShape2D
+│
+├── Hurtbox (Area2D)
+│
+├── AttackOrigin (Marker2D)
+│
+├── InteractionArea (Area2D)
+│
+└── StateMachine
+Đây là scene tham khảo. Một số thành phần có thể được tách thành scene con để tái sử dụng.
+9.2. Player State Machine
+#chatgpt-mermaid-_r_2ef_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_2ef_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ef_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_2ef_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_2ef_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_2ef_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_2ef_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_2ef_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_2ef_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_2ef_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_2ef_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2ef_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2ef_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_2ef_ p{margin:0;}#chatgpt-mermaid-_r_2ef_ defs [id$="-barbEnd"]{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2ef_ g.stateGroup text{fill:rgb(83, 154, 248);stroke:none;font-size:10px;}#chatgpt-mermaid-_r_2ef_ g.stateGroup text{fill:rgb(13, 13, 13);stroke:none;font-size:10px;}#chatgpt-mermaid-_r_2ef_ g.stateGroup .state-title{font-weight:bolder;fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ g.stateGroup rect{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_2ef_ g.stateGroup line{stroke:rgb(143, 143, 143);stroke-width:1;}#chatgpt-mermaid-_r_2ef_ .transition{stroke:rgb(143, 143, 143);stroke-width:1;fill:none;}#chatgpt-mermaid-_r_2ef_ .stateGroup .composit{fill:transparent;border-bottom:1px;}#chatgpt-mermaid-_r_2ef_ .stateGroup .alt-composit{fill:#e0e0e0;border-bottom:1px;}#chatgpt-mermaid-_r_2ef_ .state-note{stroke:rgb(107, 198, 127);fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_2ef_ .state-note text{fill:rgb(13, 13, 13);stroke:none;font-size:10px;}#chatgpt-mermaid-_r_2ef_ .stateLabel .box{stroke:none;stroke-width:0;fill:rgb(222, 234, 251);opacity:0.5;}#chatgpt-mermaid-_r_2ef_ .edgeLabel .label rect{fill:rgb(222, 234, 251);opacity:0.5;}#chatgpt-mermaid-_r_2ef_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_2ef_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2ef_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_2ef_ .edgeLabel .label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ .label div .edgeLabel{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ .stateLabel text{fill:rgb(13, 13, 13);font-size:10px;font-weight:bold;}#chatgpt-mermaid-_r_2ef_ .node circle.state-start{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2ef_ .node .fork-join{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2ef_ .node circle.state-end{fill:rgb(83, 154, 248);stroke:transparent;stroke-width:1.5;}#chatgpt-mermaid-_r_2ef_ .end-state-inner{fill:transparent;stroke-width:1.5;}#chatgpt-mermaid-_r_2ef_ .node rect{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_2ef_ .node polygon{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_2ef_ [id$="-barbEnd"]{fill:rgb(143, 143, 143);}#chatgpt-mermaid-_r_2ef_ .statediagram-cluster rect{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_2ef_ .cluster-label,#chatgpt-mermaid-_r_2ef_ .nodeLabel{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ .statediagram-cluster rect.outer{rx:5px;ry:5px;}#chatgpt-mermaid-_r_2ef_ .statediagram-state .divider{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_2ef_ .statediagram-state .title-state{rx:5px;ry:5px;}#chatgpt-mermaid-_r_2ef_ .statediagram-cluster.statediagram-cluster .inner{fill:transparent;}#chatgpt-mermaid-_r_2ef_ .statediagram-cluster.statediagram-cluster-alt .inner{fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_2ef_ .statediagram-cluster .inner{rx:0;ry:0;}#chatgpt-mermaid-_r_2ef_ .statediagram-state rect.basic{rx:5px;ry:5px;}#chatgpt-mermaid-_r_2ef_ .statediagram-state rect.divider{stroke-dasharray:10,10;fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_2ef_ .note-edge{stroke-dasharray:5;}#chatgpt-mermaid-_r_2ef_ .statediagram-note rect{fill:rgb(243, 243, 243);stroke:rgb(107, 198, 127);stroke-width:1px;rx:0;ry:0;}#chatgpt-mermaid-_r_2ef_ .statediagram-note rect{fill:rgb(243, 243, 243);stroke:rgb(107, 198, 127);stroke-width:1px;rx:0;ry:0;}#chatgpt-mermaid-_r_2ef_ .statediagram-note text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ .statediagram-note .nodeLabel{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ .statediagram .edgeLabel{color:red;}#chatgpt-mermaid-_r_2ef_ [id$="-dependencyStart"],#chatgpt-mermaid-_r_2ef_ [id$="-dependencyEnd"]{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);stroke-width:1;}#chatgpt-mermaid-_r_2ef_ .statediagramTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].statediagram-cluster rect{fill:rgb(222, 234, 251);stroke:url(#chatgpt-mermaid-_r_2ef_-gradient);stroke-width:1;}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].statediagram-cluster rect.outer{rx:5px;ry:5px;filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ef_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_2ef_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_2ef_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_2ef_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_2ef_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_2ef_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_2ef_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ef_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_2ef_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_2ef_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}IdleMoveAttackDodgeCastSkillHitDead
+Mỗi trạng thái phải quy định:
+- Điều kiện vào.
+- Điều kiện thoát.
+- Animation.
+- Movement Lock.
+- Collision Behavior.
+- Combat Behavior.
+9.3. Isometric Movement
+Dùng Input Vector và Isometric Coordinate Mapping.
+
+Ví dụ:
+- WASD.
+- Di chuyển chéo.
+- Chuẩn hóa vector để tránh tốc độ chéo nhanh hơn.
+- Chuyển vector thành hướng animation.
+- Điều khiển CharacterBody2D.
+- Không dùng vị trí sprite làm nguồn quyết định collision.
+Phân biệt World Position, Visual Position và Collision Position để tránh lỗi nhân vật đi xuyên vật thể.
+10. Combat System Architecture
+Chia combat thành các module:
+CombatSystem
+│
+├── TargetingSystem
+├── AttackController
+├── SkillController
+├── DamageCalculator
+├── HitboxSystem
+├── HurtboxSystem
+├── CooldownController
+├── StatusEffectSystem
+├── EnemyAI
+├── AggroSystem
+├── LootSystem
+└── CombatFeedback
+Combat Data
+Mỗi kỹ năng được định nghĩa bằng Resource riêng:
+- Skill ID.
+- Skill Name.
+- Skill Type.
+- Damage Type.
+- Base Damage.
+- Cooldown.
+- Cast Time.
+- Range.
+- Hitbox Configuration.
+- Animation Reference.
+- VFX Reference.
+- Resource Cost.
+Đặc biệt, không hardcode sát thương trực tiếp trong animation hoặc UI.
+Enemy AI
+Dùng Finite State Machine:
+Enemy
+├── Idle
+├── Patrol
+├── DetectPlayer
+├── Chase
+├── Attack
+├── TakeDamage
+├── Retreat
+└── Dead
+Quái vật có:
+- Detection Range.
+- Attack Range.
+- Aggro Radius.
+- Leash Distance.
+- Respawn Configuration.
+- Loot Table.
+11. Character Creation & RNG Architecture
+Hệ thống lắc xúc xắc phải được tách khỏi UI.
+CharacterCreationSystem
+│
+├── DiceRollController
+├── RandomGenerator
+├── AttributeGenerator
+├── SpiritualRootGenerator
+├── TalentGenerator
+├── PhysiqueGenerator
+├── FateGenerator
+└── CharacterProfileBuilder
+Random Generation
+Sử dụng Weighted Randomization.
+
+Ví dụ bảng trọng số minh họa:
+Độ hiếm	Xác suất
+Common	60%
+Uncommon	25%
+Rare	10%
+Epic	4%
+Legendary	0.9%
+Mythical	0.1%
+Tổng: 100%.
+
+Đây chỉ là bảng xác suất thử nghiệm, chưa phải cân bằng game cuối cùng.
+
+Yêu cầu kỹ thuật:
+- Có thể cấu hình tỷ lệ trong Resource.
+- Random seed được ghi nhận.
+- Có thể tái tạo kết quả để debug.
+- Kết quả hiển thị trên UI.
+- Xác nhận mới lưu vào Profile.
+- Không để UI tự sinh số ngẫu nhiên.
+12. UI Architecture
+UI được triển khai hoàn toàn bằng Godot Control Nodes.
+14
+UI Scene Tree
+GameUI (CanvasLayer)
+│
+├── HUD
+│   ├── CharacterStatus
+│   ├── HealthBar
+│   ├── QiBar
+│   ├── ExperienceBar
+│   ├── Minimap
+│   ├── QuestTracker
+│   └── SkillHotbar
+│
+├── MainNavigation
+│
+├── CharacterPanel
+├── InventoryPanel
+├── EquipmentPanel
+├── CultivationPanel
+├── SkillPanel
+├── QuestPanel
+├── MapPanel
+├── DialoguePanel
+├── NotificationPanel
+└── SystemMenu
+Quy tắc UI
+- UI độc lập camera.
+- Hỗ trợ độ phân giải 1920×1080.
+- Có UI Scaling.
+- Không mở chồng nhiều cửa sổ không cần thiết.
+- Có trạng thái mở/đóng rõ ràng.
+- Có tooltip.
+- Có hiệu ứng chuyển cảnh.
+- Có âm thanh tương tác.
+- Dữ liệu UI lấy từ hệ thống gameplay, không tự giữ bản sao sai lệch.
+Cultivation Panel
+Nên chia tab:
+1. Overview – Tổng quan.
+2. Spiritual Root – Linh căn.
+3. Techniques – Công pháp.
+4. Realm – Cảnh giới.
+5. Breakthrough – Đột phá.
+6. Tribulation – Độ kiếp.
+Không hiển thị toàn bộ chức năng khi người chơi chưa mở khóa. Đây là cách tạo cảm giác hệ thống dần phát triển.
+13. Save / Load Architecture
+Game offline không có nghĩa là dữ liệu đơn giản.
+
+Mình đề xuất:
+
+Versioned JSON Save + Atomic File Replacement.
+
+Cấu trúc:
+{
+  "save_version": 1,
+  "profile": {
+    "character_id": "player_001",
+    "character_name": "Player",
+    "level": 1
+  },
+  "attributes": {},
+  "spiritual_root": {},
+  "cultivation": {},
+  "inventory": [],
+  "equipment": {},
+  "quests": {},
+  "world_state": {},
+  "player_position": {},
+  "settings": {}
+}
+Đây là schema minh họa.
+
+Yêu cầu:
+- Multiple Save Slots.
+- Save Versioning.
+- Data Validation.
+- Atomic Save.
+- Backup Previous Save.
+- Corrupted Save Handling.
+- Migration giữa các phiên bản dữ liệu.
+Đặc biệt: Không lưu trực tiếp các object Godot đang chạy vào file save. Phải chuyển thành dữ liệu có thể serialize, có ID ổn định và schema rõ ràng.
+14. Performance & Quality Requirements
+Hạng mục	Mục tiêu ban đầu
+Target FPS	60 FPS
+Resolution	1920×1080
+Aspect Ratio	16:9
+Gameplay	Offline
+Input	Keyboard + Mouse
+Rendering	Godot 2D
+World	Modular Zones
+Save	Local
+Language	Vietnamese
+Đây là mục tiêu cần kiểm thử trên máy cấu hình tham chiếu, không phải cam kết hiệu năng trước khi có benchmark.
+
+Các tiêu chí tối ưu:
+- Texture Atlas.
+- Object Pooling.
+- Sprite Batching.
+- Visibility Culling.
+- Animation Optimization.
+- Limited Active AI.
+- Resource Preloading.
+- Async Loading khi cần.
+PHẦN IV – DEVELOPMENT ROADMAP
+15. Milestone – Lộ trình phát triển
+Mình đề xuất 8 Milestone. Mỗi Milestone phải có sản phẩm kiểm thử được trước khi chuyển sang giai đoạn tiếp theo.
+Development Roadmap
+1. M0 – Project Foundation
+   Ưu tiên đầu tiên
+   - Khởi tạo Godot project.
+   - Thiết lập project architecture.
+   - Input Mapping.
+   - Camera Isometric.
+   - Scene Manager.
+   - Asset Import Rules.
+   - GDD và TDD.
+   Deliverable: Project chạy được và có nền tảng kỹ thuật.
+2. M1 – Character & World Prototype
+   - Player Controller.
+   - 8-Directional Movement.
+   - Hybrid Animation.
+   - Y-Sorting.
+   - Collision.
+   - Camera Follow.
+   - Một map test.
+   Deliverable: Nhân vật di chuyển mượt trong thế giới Isometric.
+3. M2 – Main Menu & Character Creation
+   - Main Menu.
+   - Save Slot.
+   - Opening Cinematic.
+   - Transmigration Sequence.
+   - D6 RNG.
+   - Spiritual Root.
+   - Character Profile.
+   Deliverable: Hoàn thành luồng New Game.
+4. M3 – Thanh Khê Village
+   - Village Map.
+   - NPC.
+   - Dialogue System.
+   - Quest System.
+   - Interaction System.
+   - Ambient NPC Behavior.
+   Deliverable: Người chơi có thể khám phá làng và hoàn thành nhiệm vụ.
+5. M4 – Combat & Hunting Zone
+   - Combat System.
+   - Enemy AI.
+   - Hitbox / Hurtbox.
+   - Skill Hotbar.
+   - Loot.
+   - Mini Boss.
+   Deliverable: Gameplay chiến đấu hoàn chỉnh.
+6. M5 – Cultivation & RPG UI
+   - Character Status.
+   - Inventory.
+   - Equipment.
+   - Skills.
+   - Cultivation.
+   - Breakthrough.
+   - Item Progression.
+   Deliverable: Hệ thống RPG cốt lõi hoạt động.
+7. M6 – Thanh Vân Phong
+   - Main Quest Continuation.
+   - Sect NPC.
+   - Spiritual Root Examination.
+   - Sect Recruitment.
+   - Chapter Finale.
+   Deliverable: Hoàn thành toàn bộ tuyến truyện chương đầu.
+8. M7 – Polish & Release
+   - Save/Load Validation.
+   - Audio.
+   - VFX.
+   - UI Polish.
+   - Performance Profiling.
+   - Bug Fixing.
+   - Windows Build.
+   Deliverable: Chapter 1 Playable Release.
+16. Definition of Done – Tiêu chuẩn nghiệm thu
+Không để Codex tự đánh giá kiểu "đã hoàn thành" chỉ vì code không báo lỗi.
+
+Mỗi Milestone cần có tiêu chí nghiệm thu.
+Hệ thống	Điều kiện nghiệm thu
+Movement	Di chuyển 8 hướng, không sai tốc độ chéo
+Camera	Theo nhân vật và không vượt giới hạn map
+Animation	Đổi hướng, chuyển trạng thái đúng
+Y-Sorting	Nhân vật đi trước/sau vật thể chính xác
+Collision	Không xuyên tường và vật cản
+Character Creation	RNG hoạt động, lưu kết quả chính xác
+Dialogue	Có hội thoại và lựa chọn
+Quest	Tiến trình không bị mất
+Combat	Tính sát thương và hit detection đúng
+Inventory	Nhặt, sử dụng, trang bị được
+Cultivation	Tu vi thay đổi theo hành động
+Save/Load	Tải lại đúng trạng thái đã lưu
+UI	Không che khuất gameplay và không sai dữ liệu
+Nguyên tắc: Một Milestone chỉ được coi là hoàn tất khi có kiểm thử chức năng, không có lỗi nghiêm trọng và tài liệu được cập nhật.
+PHẦN V – QUY ĐỊNH LÀM VIỆC VỚI CODEX
+Đây là phần mình đặc biệt khuyên bạn đưa vào dự án dưới dạng AGENTS.md.
+
+Bạn đang dùng Codex để làm một dự án tương đối lớn. Nếu không có quy định, Codex có thể tự ý thay đổi kiến trúc, tạo thêm hệ thống trùng lặp hoặc viết lại những phần đã hoàn thiện.
+AGENTS.md
+VAN DAO TU TIEN – DEVELOPMENT RULES
+1. Project Identity
+Project: Van Dao Tu Tien
+
+Genre:
+- Single-player Isometric 2.5D Xianxia Action RPG.
+- Narrative-driven Cultivation RPG.
+- MMO-inspired Real-time Combat.
+Engine: Godot 4.
+
+Art Direction:
+- HD Hand-painted.
+- Isometric Diamond Projection.
+- Hybrid 2D Animation.
+2. Source of Truth
+The following documents define the project:
+- docs/GDD.md
+- docs/STORY_BIBLE.md
+- docs/TDD.md
+- docs/ART_GUIDELINES.md
+- docs/ASSET_SPECIFICATION.md
+- docs/QUEST_DESIGN.md
+- docs/DEVELOPMENT_ROADMAP.md
+Always inspect the relevant documents before implementing a feature.
+
+If requirements conflict, do not silently choose one. Report the conflict and request clarification.
+3. Architecture Rules
+- Use modular scene-based architecture.
+- Use Data-driven Design.
+- Separate gameplay logic from presentation.
+- Use Godot Resources for reusable game data.
+- Use Signals for decoupled communication.
+- Avoid unnecessary Autoload singletons.
+- Avoid monolithic scripts.
+- Avoid duplicate systems.
+- Keep stable IDs for persistent game entities.
+- Keep UI independent from world rendering.
+4. Asset Rules
+- Never assume missing assets exist.
+- Never silently replace final assets with placeholders.
+- Maintain consistent character scale and pivot.
+- Follow ASSET_SPECIFICATION.md.
+- Use hybrid animation according to asset category.
+- Maintain consistent naming conventions.
+- Validate texture import settings.
+- Do not modify source assets destructively.
+5. Gameplay Rules
+- Player movement must use consistent isometric coordinate mapping.
+- Animation must reflect actual player movement and combat state.
+- Combat logic must be independent of animation presentation.
+- RNG must be configurable and testable.
+- Character attributes must have a single source of truth.
+- Quest progression must be persistent.
+- Cultivation logic must be independent of UI.
+- Save data must use versioned schemas.
+6. Development Workflow
+Before implementing a milestone:
+1. Inspect the current project.
+2. Read the relevant design documents.
+3. Identify dependencies.
+4. Present an implementation plan.
+5. Identify missing assets.
+6. Define acceptance criteria.
+7. Wait for approval when the task requires architectural decisions.
+After implementation:
+1. Run relevant tests.
+2. Validate scenes.
+3. Check runtime errors.
+4. Verify existing functionality.
+5. Update documentation.
+6. Report modified files and known limitations.
+7. Scope Control
+- Implement only the approved milestone.
+- Do not introduce multiplayer.
+- Do not introduce online networking.
+- Do not implement unapproved high-level cultivation systems.
+- Do not invent new main story events.
+- Do not change established character lore without approval.
+- Do not expand the world beyond the approved Chapter 1 scope.
+8. Code Quality
+- Use clear naming conventions.
+- Keep scripts focused.
+- Prefer reusable components.
+- Avoid unnecessary abstractions.
+- Use typed GDScript where practical.
+- Handle invalid resources safely.
+- Avoid hardcoded gameplay values.
+- Keep configuration data separate from gameplay logic.
+9. Communication
+Before major changes, explain:
+- What will be implemented.
+- Which files will be created or modified.
+- Which systems will be affected.
+- Which assets are required.
+- How the implementation will be tested.
+Never claim a feature is complete without validation.
+PHẦN VI – CÁC QUYẾT ĐỊNH CẦN KHÓA TRƯỚC KHI CODE
+GDD và TDD đã có nền tảng, nhưng có một số chi tiết chưa thể coi là quyết định cuối cùng. Mình không muốn tự ý quyết định thay bạn những thứ ảnh hưởng lớn đến game.
+
+Dưới đây là 5 điểm cần khóa.
+1. Phương thức chiến đấu
+Tab-target MMORPG – chọn mục tiêu rồi sử dụng kỹ năng.
+Action Combat – tự định hướng và tung đòn trực tiếp.
+Hybrid Combat – kết hợp khóa mục tiêu và đánh tự do.
+2. Cách di chuyển trong bản đồ
+Free Movement – di chuyển tự do theo 8 hướng.
+Click-to-Move – click vị trí để nhân vật tự tìm đường.
+Hybrid – WASD và Click-to-Move.
+3. Nhân vật chính
+Nam cố định, có ngoại hình và cốt truyện riêng.
+Tùy chỉnh giới tính và ngoại hình.
+4. Hệ thống lắc thiên phú
+Một lần lắc D6 quyết định toàn bộ thuộc tính.
+Lắc riêng từng nhóm thuộc tính.
+Một lần lắc chính, sau đó có các lần lắc phụ.
+5. Camera
+Fixed Isometric – góc nhìn cố định.
+Rotatable Isometric – xoay camera.
+Fixed Isometric + Zoom – không xoay nhưng phóng to/thu nhỏ.
+Xác nhận 5 quyết định
+Kết luận: Thứ tự triển khai mình khuyên dùng
+Không nên bắt Codex tạo game ngay sau khi nhận GDD.
+
+Thứ tự hợp lý:
+1. Khóa 5 quyết định ở trên.
+2. Hoàn thiện 7 tài liệu trong docs/.
+3. Tạo AGENTS.md.
+4. Yêu cầu Codex kiểm tra tính nhất quán giữa GDD và TDD.
+5. Phê duyệt kiến trúc.
+6. Mới bắt đầu M0.
+Một quyết định quan trọng nữa về sản xuất: Mình khuyên bạn tạo trước một bộ Asset Prototype gồm một nhân vật chính, một bộ animation di chuyển, một con quái và một đoạn map Thanh Khê thôn. Khi chúng hoạt động đúng trong Godot, mới sản xuất hàng loạt asset. Như vậy sẽ giảm đáng kể nguy cơ phải làm lại toàn bộ hình ảnh vì sai tỷ lệ hoặc sai phương pháp animation.
+
+Mục tiêu không phải tạo một bản demo có nhiều nút bấm, mà là xây dựng được một nền tảng RPG có thể phát triển tiếp qua nhiều chương mà không phải viết lại từ đầu.
+Chốt các quyết định thiết kế Vạn Đạo Tu Tiên: Combat = hybrid; Movement = free; Protagonist = custom; Dice = six; Camera = fixed. Hãy cập nhật GDD/TDD và xác định các acceptance criteria cuối cùng trước khi tạo project Godot.
+Đã chốt đủ 5 quyết định thiết kế cho Vạn Đạo Tu Tiên. Mình sẽ cập nhật GDD, TDD và bộ Acceptance Criteria theo các quyết định này.
+
+Lưu ý: Đây là bước hoàn thiện tài liệu thiết kế. Chưa tạo project Godot, chưa viết code và chưa triển khai gameplay. Sau khi bạn duyệt bộ tiêu chí cuối cùng, chúng ta mới chuyển sang M0 – Project Foundation.
+1. Design Decisions – Quyết định thiết kế đã khóa
+Combat
+LOCKED
+Hybrid Combat
+Kết hợp Tab-target MMORPG và Action Combat. Người chơi có thể khóa mục tiêu, nhưng vẫn phải điều hướng nhân vật, né đòn, định hướng kỹ năng và quan tâm đến vùng va chạm.Movement
+LOCKED
+Free 8-way Movement
+Di chuyển tự do theo 8 hướng bằng bàn phím. Không sử dụng click-to-move trong phiên bản đầu tiên.Protagonist
+LOCKED
+Custom Character
+Người chơi tự thiết lập nhân vật chính, bao gồm giới tính và ngoại hình trong phạm vi tùy chỉnh mà game hỗ trợ.Dice System
+LOCKED
+Single D6 Roll
+Một lần gieo xúc xắc D6 quyết định gói chỉ số khởi đầu của nhân vật. Không gieo riêng từng thuộc tính.Camera
+LOCKED
+Fixed Isometric
+Camera isometric cố định góc nhìn, không xoay. Camera có thể bám theo nhân vật nhưng không thay đổi hướng chiếu.
+2. Cập nhật GDD – Game Design Document
+2.1. Core Gameplay
+Vòng lặp gameplay chính:
+1. Khám phá thế giới tu tiên.
+2. Gặp NPC, nhận nhiệm vụ và tìm kiếm tài nguyên.
+3. Chiến đấu với yêu thú, đối thủ và các thế lực khác.
+4. Thu thập vật phẩm, trang bị, linh thạch và tài nguyên tu luyện.
+5. Nâng cấp kỹ năng, thuộc tính và cảnh giới.
+6. Mở khóa khu vực, nhiệm vụ và tuyến truyện mới.
+Game là single-player offline, có phong cách chiến đấu lấy cảm hứng từ MMORPG nhưng được thiết kế phù hợp với trải nghiệm RPG cá nhân.
+2.2. Combat Design – Hybrid Combat
+actugaming.net
+Combat sẽ có hai lớp tương tác.
+
+Lớp 1 – Target-based Combat
+- Chọn mục tiêu bằng chuột hoặc phím tắt.
+- Hiển thị thông tin mục tiêu: tên, HP, cấp độ.
+- Hỗ trợ khóa mục tiêu.
+- Kỹ năng có thể yêu cầu mục tiêu hợp lệ.
+- Có thể chuyển đổi giữa các mục tiêu gần đó.
+Lớp 2 – Action-based Combat
+- Di chuyển tự do trong khi chiến đấu.
+- Đòn đánh có hướng và vùng va chạm.
+- Né tránh bằng thao tác điều khiển.
+- Một số kỹ năng có thể định hướng theo vị trí hoặc hướng nhân vật.
+- Có thể né kỹ năng của quái vật và boss.
+- Có hiệu ứng trúng đòn, đẩy lùi, choáng hoặc trạng thái bất lợi.
+Nguyên tắc quan trọng: Khóa mục tiêu không đồng nghĩa với tự động thắng trận. Người chơi vẫn cần chọn vị trí, hướng tấn công và thời điểm sử dụng kỹ năng.
+
+Phân loại kỹ năng:
+Loại	Cơ chế
+Single Target	Tấn công một mục tiêu
+Directional	Tấn công theo hướng
+AoE	Gây sát thương trong vùng
+Projectile	Phóng đạn hoặc kiếm khí
+Dash	Lướt đến vị trí khác
+Buff/Debuff	Tăng hoặc giảm thuộc tính
+Channeling	Tụ lực trước khi thi triển
+MVP cần triển khai trước: đánh thường, khóa mục tiêu, né tránh, kỹ năng định hướng, kỹ năng đơn mục tiêu và kỹ năng AoE.
+2.3. Movement & Camera
+taptap.cn
+- Điều khiển bằng WASD hoặc phím mũi tên.
+- Hỗ trợ 8 hướng: N, NE, E, SE, S, SW, W, NW.
+- Di chuyển theo mặt phẳng isometric.
+- Chuẩn hóa vector để tránh di chuyển chéo nhanh hơn.
+- Camera theo dõi nhân vật.
+- Góc nhìn và hướng camera cố định.
+- Không hỗ trợ xoay camera.
+- Không hỗ trợ click-to-move trong phiên bản đầu.
+Cần phân biệt ba hệ tọa độ:
+- World Position: vị trí thực của nhân vật trong thế giới.
+- Visual Position: vị trí hiển thị của hình ảnh nhân vật.
+- Collision Position: vị trí va chạm vật lý.
+Điều này đặc biệt quan trọng khi nhân vật có sprite cao và bóng đổ.
+2.4. Character Creation & D6
+author.today
+Nhân vật chính được tạo trước khi bước vào thế giới game.
+
+Thông tin tùy chỉnh:
+- Giới tính.
+- Tên nhân vật.
+- Ngoại hình trong phạm vi bộ asset có sẵn.
+- Một số lựa chọn diện mạo như kiểu tóc, trang phục và màu sắc nếu asset hỗ trợ.
+Sau khi tùy chỉnh ngoại hình, người chơi thực hiện một lần gieo xúc xắc D6.
+
+Nguyên tắc D6:
+- Chỉ có một lần gieo.
+- Mỗi mặt xúc xắc đại diện cho một Character Profile.
+- Profile quyết định toàn bộ gói chỉ số khởi đầu.
+- Không gieo lại từng chỉ số riêng lẻ.
+- Kết quả được lưu vào nhân vật.
+- Không tự động cho phép reroll nếu người chơi không hài lòng.
+Bảng D6 đề xuất cho GDD:
+Kết quả	Profile khởi đầu	Định hướng
+1	Thể phàm	Sinh tồn, thể chất
+2	Linh mẫn	Tốc độ, né tránh
+3	Ngộ tính	Học công pháp, tu luyện
+4	Tinh thần	Linh lực, kỹ năng
+5	Khí vận	May mắn, khám phá
+6	Thiên phú dị thường	Gói chỉ số đặc biệt
+Đây là bảng định hướng thiết kế, chưa phải bảng cân bằng chỉ số cuối cùng. Các giá trị STR, CON, AGI, INT, SPR và những thuộc tính tu luyện sẽ được định nghĩa cụ thể trong Character Balance Sheet.
+
+Điểm cần giữ: D6 không nên quyết định ngoại hình. Ngoại hình do người chơi lựa chọn; D6 quyết định năng lực khởi đầu.
+2.5. Story & Chapter 1
+Cốt truyện chương đầu vẫn giữ nguyên cấu trúc:
+1. Opening Cinematic
+   
+   Cuộc xung đột giữa chính đạo và ma đạo. Giới thiệu bối cảnh và thế giới tu tiên.
+2. Transmigration
+   
+   Nhân vật chính từ thế giới hiện đại xuyên không đến Thiên Huyền Đại Lục, kích hoạt Vạn Đạo Hệ Thống.
+3. Character Creation
+   
+   Tùy chỉnh nhân vật và gieo D6 để xác định gói chỉ số khởi đầu.
+4. Thanh Khê Thôn
+   
+   Làm quen với NPC, trưởng thôn, dân làng và các nhiệm vụ đầu tiên.
+5. Trúc Lâm
+   
+   Khám phá khu săn quái, chiến đấu, thu thập tài nguyên và làm quen với hệ thống combat.
+6. Thanh Vân Phong
+   
+   Gặp người của tông môn, kiểm tra linh căn và mở ra hướng tu luyện.
+3. Cập nhật TDD – Technical Design Document
+3.1. Công nghệ và kiến trúc
+Hạng mục	Quyết định
+Engine	Godot 4
+Language	GDScript
+Game Type	2D Isometric / Simulated 2.5D
+Rendering	HD Hand-painted
+Animation	Hybrid
+Camera	Fixed Isometric Camera2D
+Physics	Godot 2D Physics
+Navigation	NavigationRegion2D
+Data	Resource + JSON
+Save	Versioned JSON
+Network	Không sử dụng
+Platform mục tiêu	Windows PC
+Kiến trúc vẫn theo nguyên tắc:
+- Scene-based.
+- Modular.
+- Data-driven.
+- Event-driven.
+- Tách gameplay khỏi presentation.
+- Không gom toàn bộ logic vào một GameManager.
+3.2. Combat Architecture
+Cấu trúc module đề xuất:
+CombatManager
+├── TargetingSystem
+├── LockOnSystem
+├── AttackSystem
+├── SkillSystem
+├── HitboxSystem
+├── HurtboxSystem
+├── DamageCalculator
+├── CooldownSystem
+├── StatusEffectSystem
+└── CombatFeedback
+Luồng xử lý một đòn đánh:
+Player Input
+    |
+    v
+Combat State Machine
+    |
+    v
+Attack / Skill Request
+    |
+    v
+Target Validation
+    |
+    v
+Hitbox Activation
+    |
+    v
+Collision Detection
+    |
+    v
+Damage Calculation
+    |
+    v
+Target Health Update
+    |
+    v
+Combat Feedback
+Quy tắc kỹ thuật:
+- TargetingSystem quản lý mục tiêu đang được chọn.
+- LockOnSystem quản lý trạng thái khóa mục tiêu.
+- HitboxSystem xác định vùng gây sát thương.
+- HurtboxSystem xác định vùng nhận sát thương.
+- DamageCalculator tính toán sát thương độc lập với animation.
+- Animation chỉ thể hiện hành động, không phải nguồn quyết định duy nhất của sát thương.
+- SkillSystem đọc cấu hình kỹ năng từ Resource.
+- Enemy AI có state machine riêng.
+Ví dụ dữ liệu kỹ năng:
+class_name SkillData
+extends Resource
+
+@export var skill_id: String
+@export var skill_name: String
+@export var damage_type: String
+
+@export var base_damage: float
+@export var cooldown: float
+@export var cast_time: float
+@export var range: float
+
+@export var requires_target: bool
+@export var hitbox_data: Resource
+@export var animation_data: Resource
+@export var vfx_data: Resource
+3.3. Movement Architecture
+Player
+├── CharacterBody2D
+├── VisualRoot
+│   ├── Shadow
+│   └── CharacterRig
+├── AnimationPlayer
+├── AnimationTree
+├── DirectionController
+├── StateMachine
+├── CollisionShape2D
+├── Hurtbox
+├── AttackOrigin
+└── InteractionArea
+Luồng di chuyển:
+1. Nhận input WASD.
+2. Chuyển đổi vector input sang hướng di chuyển isometric.
+3. Chuẩn hóa vector.
+4. Kiểm tra trạng thái hiện tại.
+5. Cập nhật velocity.
+6. Di chuyển bằng CharacterBody2D.
+7. Xác định hướng animation.
+8. Cập nhật Y-sort.
+Các trạng thái cần hỗ trợ:
+
+Idle, Move, Attack, Dodge, CastSkill, Hit, Dead.
+
+Không cho phép movement tự ý ghi đè các trạng thái đang khóa chuyển động, ví dụ một số animation thi triển kỹ năng hoặc bị choáng.
+3.4. Camera Architecture
+Camera sử dụng Camera2D:
+- Follow Player.
+- Fixed rotation.
+- Fixed projection angle.
+- Fixed zoom trong phiên bản đầu.
+- Không cho phép người chơi xoay camera.
+- Không có click-to-move.
+- Không phụ thuộc camera để tính toán va chạm.
+3.5. Character Generation Architecture
+CharacterCreation
+├── AppearanceCustomizer
+├── CharacterNameInput
+├── DicePresentation
+├── DiceGenerator
+├── CharacterProfileResolver
+├── AttributeInitializer
+└── CharacterProfileSaver
+Luồng xử lý:
+Customize Appearance
+        |
+        v
+Confirm Character
+        |
+        v
+Roll D6 Once
+        |
+        v
+Resolve Character Profile
+        |
+        v
+Initialize All Starting Attributes
+        |
+        v
+Save Character Profile
+        |
+        v
+Enter Game World
+Yêu cầu quan trọng:
+- Logic RNG phải độc lập với giao diện.
+- Mỗi lần tạo nhân vật mới chỉ được thực hiện một lần gieo.
+- Dùng seed có thể ghi lại để phục vụ debug.
+- Không để UI tự tính toán chỉ số.
+- Character Profile phải có stable ID.
+- Lưu cả kết quả xúc xắc và profile đã được tạo.
+- Khi load game không được gieo lại xúc xắc.
+3.6. Asset Pipeline
+Giữ nguyên định hướng HD Hand-painted và Hybrid Animation.
+Asset	Cách triển khai
+Player/NPC locomotion	Skeletal / Cutout
+Idle	Skeletal hoặc frame-by-frame
+Basic attack	Frame-by-frame
+Heavy attack	Frame-by-frame
+Skill animation	Frame-by-frame
+Hit/Death	Frame-by-frame
+VFX	Frame-by-frame / Particle
+UI	Control nodes + texture
+Environment	Hand-painted sprites
+Không bắt buộc tất cả nhân vật phải dùng cùng một loại rig. Asset Pipeline cần cho phép kết hợp skeletal và frame-by-frame.
+4. Acceptance Criteria – Bộ tiêu chí nghiệm thu cuối cùng
+Đây là phần quan trọng nhất. Mỗi milestone chỉ được xem là hoàn thành khi đạt các điều kiện tương ứng.
+AC-01: Project Foundation
+- [ ] Project mở được bằng Godot 4.
+- [ ] Cấu hình độ phân giải mục tiêu 1920×1080, 16:9.
+- [ ] Có Input Map.
+- [ ] Có Scene Router.
+- [ ] Có GameState.
+- [ ] Có EventBus.
+- [ ] Có SaveManager.
+- [ ] Có cấu trúc thư mục theo TDD.
+- [ ] Có tài liệu hướng dẫn import asset.
+- [ ] Không có lỗi nghiêm trọng khi chạy project.
+AC-02: Player Movement & Camera
+- [ ] Nhân vật di chuyển đủ 8 hướng.
+- [ ] Tốc độ di chuyển chéo được chuẩn hóa.
+- [ ] Không xuyên tường và vật cản.
+- [ ] Camera theo nhân vật.
+- [ ] Camera không xoay.
+- [ ] Camera không tự thay đổi zoom.
+- [ ] Hướng nhân vật và animation khớp với hướng di chuyển.
+- [ ] Y-sort hoạt động chính xác.
+- [ ] Collision không bị lệch khỏi hình ảnh nhân vật.
+- [ ] Có thể chuyển trạng thái Idle và Move chính xác.
+AC-03: Hybrid Animation
+- [ ] Có Idle và Walk cho nhân vật.
+- [ ] Có đủ hướng animation theo phạm vi asset đã sản xuất.
+- [ ] Có thể chuyển đổi giữa skeletal và frame-by-frame.
+- [ ] Attack không bị gián đoạn bởi input di chuyển không hợp lệ.
+- [ ] Animation không làm thay đổi vị trí collision ngoài ý muốn.
+- [ ] Không phát sinh lỗi rig hoặc sprite khi chuyển hướng.
+- [ ] Animation có thể được cấu hình mà không phải viết lại gameplay logic.
+AC-04: Character Creation & D6
+- [ ] Người chơi chọn được giới tính.
+- [ ] Người chơi nhập được tên.
+- [ ] Người chơi tùy chỉnh được những phần ngoại hình đã hỗ trợ.
+- [ ] Có animation hoặc hiệu ứng gieo D6.
+- [ ] Một nhân vật chỉ có một lần gieo D6 khi khởi tạo.
+- [ ] Sáu mặt xúc xắc tương ứng sáu profile hợp lệ.
+- [ ] Profile tạo ra đầy đủ chỉ số khởi đầu.
+- [ ] Kết quả được lưu.
+- [ ] Load game không tạo lại chỉ số.
+- [ ] Có thể kiểm thử RNG độc lập với UI.
+AC-05: World & NPC
+- [ ] Có bản đồ Thanh Khê Thôn.
+- [ ] Có nhân vật trưởng thôn.
+- [ ] Có NPC dân làng.
+- [ ] Có hệ thống tương tác.
+- [ ] Có hộp thoại.
+- [ ] Có NPC đứng, đi lại hoặc thực hiện hoạt động cơ bản.
+- [ ] Có thể chuyển từ làng sang khu vực khác.
+- [ ] Không bị lỗi khi chuyển scene.
+- [ ] NPC có ID ổn định.
+AC-06: Quest System
+- [ ] Nhận nhiệm vụ.
+- [ ] Cập nhật tiến độ.
+- [ ] Hoàn thành nhiệm vụ.
+- [ ] Nhận phần thưởng.
+- [ ] Có điều kiện mở khóa nhiệm vụ.
+- [ ] Nhiệm vụ lưu được trạng thái.
+- [ ] Thoát game và load lại không mất tiến độ.
+- [ ] Không nhận thưởng trùng do thao tác lặp.
+AC-07: Combat System
+- [ ] Chọn mục tiêu bằng thao tác người chơi.
+- [ ] Khóa và bỏ khóa mục tiêu.
+- [ ] Hiển thị HP mục tiêu.
+- [ ] Đánh thường hoạt động.
+- [ ] Hitbox và Hurtbox hoạt động chính xác.
+- [ ] Kỹ năng đơn mục tiêu hoạt động.
+- [ ] Kỹ năng định hướng hoạt động.
+- [ ] Kỹ năng AoE hoạt động.
+- [ ] Né tránh hoạt động.
+- [ ] Có cooldown.
+- [ ] Có sát thương và phản hồi trúng đòn.
+- [ ] Enemy AI có Idle, Patrol, Detect, Chase, Attack, Hit và Dead.
+- [ ] Có thể giết quái và nhận vật phẩm.
+- [ ] Có thể kiểm soát khoảng cách và vùng tấn công.
+- [ ] Không gây sát thương nhiều lần bất thường từ cùng một lần va chạm.
+AC-08: Inventory & Equipment
+- [ ] Nhặt vật phẩm.
+- [ ] Hiển thị vật phẩm trong túi đồ.
+- [ ] Sử dụng vật phẩm.
+- [ ] Trang bị và tháo trang bị.
+- [ ] Chỉ số thay đổi theo trang bị.
+- [ ] Vật phẩm có stable ID.
+- [ ] Không mất hoặc nhân đôi vật phẩm khi lưu/load.
+AC-09: Cultivation System
+- [ ] Hiển thị linh căn.
+- [ ] Hiển thị chỉ số tu luyện.
+- [ ] Có tài nguyên tu luyện.
+- [ ] Có thể tích lũy tiến độ tu luyện.
+- [ ] Có công pháp.
+- [ ] Có điều kiện đột phá.
+- [ ] Có thay đổi thuộc tính khi đột phá.
+- [ ] Có thông báo đột phá.
+- [ ] Cơ chế thiên kiếp được thiết kế theo module độc lập.
+- [ ] Chỉ hiển thị chức năng đã mở khóa.
+AC-10: UI/UX
+- [ ] HUD hiển thị HP, Qi và thông tin nhân vật.
+- [ ] Có thanh kỹ năng.
+- [ ] Có bảng nhiệm vụ.
+- [ ] Có Inventory.
+- [ ] Có Character.
+- [ ] Có Equipment.
+- [ ] Có Cultivation.
+- [ ] Có Dialogue.
+- [ ] Có System Menu.
+- [ ] UI không di chuyển theo camera.
+- [ ] Các panel mở/đóng đúng.
+- [ ] Không có nút giả hoặc chức năng chưa hoạt động được trình bày như đã hoàn thành.
+AC-11: Save & Load
+- [ ] Có nhiều slot lưu.
+- [ ] Lưu được thông tin nhân vật.
+- [ ] Lưu được vị trí và scene.
+- [ ] Lưu được inventory và equipment.
+- [ ] Lưu được quest progress.
+- [ ] Lưu được cultivation progress.
+- [ ] Có kiểm tra dữ liệu đầu vào.
+- [ ] Có backup khi ghi đè.
+- [ ] Có xử lý save lỗi hoặc thiếu dữ liệu.
+- [ ] Có versioning và schema migration.
+AC-12: Chapter 1 Completion
+- [ ] Có opening cinematic.
+- [ ] Có sự kiện xuyên không.
+- [ ] Có Vạn Đạo Hệ Thống.
+- [ ] Có character creation.
+- [ ] Có D6.
+- [ ] Có Thanh Khê Thôn.
+- [ ] Có chuỗi nhiệm vụ đầu tiên.
+- [ ] Có khu vực Trúc Lâm.
+- [ ] Có chiến đấu và săn yêu thú.
+- [ ] Có sự kiện gặp Thanh Vân Phong.
+- [ ] Có kiểm tra linh căn.
+- [ ] Có kết thúc chương đầu và mở ra chương tiếp theo.
+5. Điều kiện kỹ thuật trước khi tạo project
+Ngoài Acceptance Criteria, cần có các tài liệu sau trong docs/ để Codex không tự suy diễn:
+Tài liệu	Nội dung	Trạng thái
+GDD.md	Gameplay, thế giới, nhân vật, combat, cultivation	Cập nhật theo quyết định
+TDD.md	Kiến trúc Godot, module, scene, data flow	Cập nhật theo quyết định
+ART_GUIDELINES.md	HD Hand-painted, Isometric, visual consistency	Đã xác định định hướng
+ASSET_SPECIFICATION.md	Kích thước, pivot, animation, naming	Bản định hướng
+QUEST_DESIGN.md	Quest flow và NPC Chapter 1	Cần đặc tả chi tiết
+CHARACTER_BALANCE.md	Sáu D6 profiles, chỉ số, công thức	Cần đặc tả chi tiết
+COMBAT_SPECIFICATION.md	Hitbox, targeting, skill, damage, enemy AI	Cần đặc tả chi tiết
+SAVE_DATA_SCHEMA.md	Cấu trúc dữ liệu lưu game	Cần đặc tả chi tiết
+DEVELOPMENT_ROADMAP.md	Milestone và thứ tự triển khai	Đã có khung
+ACCEPTANCE_CRITERIA.md	Điều kiện nghiệm thu	Đã xác định
+6. Thứ tự phát triển chính thức
+Vạn Đạo Tu Tiên – Development Roadmap
+1. M0 – Project Foundation
+   
+   Khởi tạo Godot, cấu trúc project, Input, Scene Router, EventBus và tài liệu.
+2. M1 – Player & World Prototype
+   
+   Movement, camera, isometric, Y-sort, collision và animation.
+3. M2 – Main Menu & Character Creation
+   
+   Main Menu, tạo nhân vật, tùy chỉnh, D6 và lưu profile.
+4. M3 – Thanh Khê Thôn
+   
+   Map, NPC, dialogue, interaction và quest.
+5. M4 – Combat & Hunting Zone
+   
+   Hybrid combat, enemy AI, kỹ năng, vật phẩm và boss đầu tiên.
+6. M5 – RPG & Cultivation
+   
+   Character, Inventory, Equipment, Skill và Cultivation UI.
+7. M6 – Thanh Vân Phong
+   
+   Tuyến truyện, linh căn, tông môn và kết thúc chương đầu.
+8. M7 – Polish & Release
+   
+   Save/load, âm thanh, VFX, tối ưu, kiểm thử và Windows build.
+7. Những điểm cần duyệt trước khi tạo project
+Mình thấy có 3 nội dung cần đặc tả kỹ hơn trước M0, không phải thay đổi các quyết định đã khóa:
+1. D6 Character Profiles: Cần xác định chính xác sáu profile có chỉ số bao nhiêu, linh căn có bị D6 quyết định hay không, và profile nào có lợi thế gì.
+2. Hybrid Combat: Cần xác định thao tác cụ thể: chuột trái đánh thường, chuột phải khóa mục tiêu hay dùng phím Tab, kỹ năng đặt trên phím nào, né bằng phím nào.
+3. Custom Character: Cần chốt phạm vi tùy chỉnh ban đầu: giới tính, khuôn mặt, tóc, trang phục hay chỉ chọn một số mẫu nhân vật có sẵn.
+Đề xuất của mình: Chưa tạo project Godot ngay. Hãy hoàn thiện ba tài liệu đặc tả này trước. Nếu tạo project khi những phần trên còn mơ hồ, Codex rất dễ tự đưa ra quyết định thay chúng ta, dẫn đến phải sửa kiến trúc hoặc gameplay về sau.
+
+Bạn có thể duyệt bộ GDD/TDD và Acceptance Criteria này trước; bước tiếp theo mình sẽ hoàn thiện ba đặc tả còn thiếu thành tài liệu chính thức để Codex sử dụng làm nguồn sự thật khi bắt đầu M0.
